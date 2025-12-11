@@ -1,0 +1,1050 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20252.25.1003.1601                               -->
+<workbook original-version='18.1' source-build='2025.2.4 (20252.25.1003.1601)' source-platform='win' version='18.1' xml:base='https://public.tableau.com' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <CascadingFiltersHamburgerUI />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <_.fcp.VConnDownstreamExtractsWithWarnings.true...VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+  </document-format-change-manifest>
+  <repository-location id='Line_chart_Covid_intl' path='/workbooks' revision='1.0' />
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='COVID_intl' inline='true' name='federated.0n2db0a0r4vkfu1ahc7vq1pt2ab1' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='COVID_intl' name='textscan.0o4z32v0snp4jq1brx9mz0iehy68'>
+            <connection class='textscan' directory='C:/Users/Reshma/Downloads' filename='COVID_intl.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.0o4z32v0snp4jq1brx9mz0iehy68' name='COVID_intl.csv' table='[COVID_intl#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='string' name='Case_Type' ordinal='0' />
+            <column datatype='string' name='People_Total_Tested_Count' ordinal='1' />
+            <column datatype='integer' name='Cases' ordinal='2' />
+            <column datatype='integer' name='Difference' ordinal='3' />
+            <column datatype='date' name='Date' ordinal='4' />
+            <column datatype='string' name='Combined_Key' ordinal='5' />
+            <column datatype='string' name='Country_Region' ordinal='6' />
+            <column datatype='string' name='Province_State' ordinal='7' />
+            <column datatype='string' name='Admin2' ordinal='8' />
+            <column datatype='string' name='iso2' ordinal='9' />
+            <column datatype='string' name='iso3' ordinal='10' />
+            <column datatype='string' name='FIPS' ordinal='11' />
+            <column datatype='real' name='Lat' ordinal='12' />
+            <column datatype='real' name='Long' ordinal='13' />
+            <column datatype='integer' name='Population_Count' ordinal='14' />
+            <column datatype='string' name='People_Hospitalized_Cumulative_Count' ordinal='15' />
+            <column datatype='string' name='Data_Source' ordinal='16' />
+            <column datatype='datetime' name='Prep_Flow_Runtime' ordinal='17' />
+            <column datatype='string' name='F19' ordinal='18' />
+            <column datatype='string' name='https://data.world/covid-19-data-resource-hub/covid-19-case-counts/workspace/file?filename=COVID-19+Cases.csv' ordinal='19' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[COVID_intl.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Case_Type</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Case_Type]</local-name>
+            <parent-name>[COVID_intl.csv]</parent-name>
+            <remote-alias>Case_Type</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[COVID_intl.csv_4DC96A39D6354AC991C731C6FD5B90C6]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>People_Total_Tested_Count</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[People_Total_Tested_Count]</local-name>
+            <parent-name>[COVID_intl.csv]</parent-name>
+            <remote-alias>People_Total_Tested_Count</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <approx-count>1</approx-count>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[COVID_intl.csv_4DC96A39D6354AC991C731C6FD5B90C6]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Cases</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Cases]</local-name>
+            <parent-name>[COVID_intl.csv]</parent-name>
+            <remote-alias>Cases</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[COVID_intl.csv_4DC96A39D6354AC991C731C6FD5B90C6]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Difference</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Difference]</local-name>
+            <parent-name>[COVID_intl.csv]</parent-name>
+            <remote-alias>Difference</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[COVID_intl.csv_4DC96A39D6354AC991C731C6FD5B90C6]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Date</remote-name>
+            <remote-type>133</remote-type>
+            <local-name>[Date]</local-name>
+            <parent-name>[COVID_intl.csv]</parent-name>
+            <remote-alias>Date</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[COVID_intl.csv_4DC96A39D6354AC991C731C6FD5B90C6]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Combined_Key</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Combined_Key]</local-name>
+            <parent-name>[COVID_intl.csv]</parent-name>
+            <remote-alias>Combined_Key</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[COVID_intl.csv_4DC96A39D6354AC991C731C6FD5B90C6]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Country_Region</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Country_Region]</local-name>
+            <parent-name>[COVID_intl.csv]</parent-name>
+            <remote-alias>Country_Region</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[COVID_intl.csv_4DC96A39D6354AC991C731C6FD5B90C6]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Province_State</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Province_State]</local-name>
+            <parent-name>[COVID_intl.csv]</parent-name>
+            <remote-alias>Province_State</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[COVID_intl.csv_4DC96A39D6354AC991C731C6FD5B90C6]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Admin2</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Admin2]</local-name>
+            <parent-name>[COVID_intl.csv]</parent-name>
+            <remote-alias>Admin2</remote-alias>
+            <ordinal>8</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <approx-count>1</approx-count>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[COVID_intl.csv_4DC96A39D6354AC991C731C6FD5B90C6]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>iso2</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[iso2]</local-name>
+            <parent-name>[COVID_intl.csv]</parent-name>
+            <remote-alias>iso2</remote-alias>
+            <ordinal>9</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[COVID_intl.csv_4DC96A39D6354AC991C731C6FD5B90C6]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>iso3</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[iso3]</local-name>
+            <parent-name>[COVID_intl.csv]</parent-name>
+            <remote-alias>iso3</remote-alias>
+            <ordinal>10</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[COVID_intl.csv_4DC96A39D6354AC991C731C6FD5B90C6]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>FIPS</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[FIPS]</local-name>
+            <parent-name>[COVID_intl.csv]</parent-name>
+            <remote-alias>FIPS</remote-alias>
+            <ordinal>11</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <approx-count>1</approx-count>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[COVID_intl.csv_4DC96A39D6354AC991C731C6FD5B90C6]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Lat</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Lat]</local-name>
+            <parent-name>[COVID_intl.csv]</parent-name>
+            <remote-alias>Lat</remote-alias>
+            <ordinal>12</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[COVID_intl.csv_4DC96A39D6354AC991C731C6FD5B90C6]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Long</remote-name>
+            <remote-type>5</remote-type>
+            <local-name>[Long]</local-name>
+            <parent-name>[COVID_intl.csv]</parent-name>
+            <remote-alias>Long</remote-alias>
+            <ordinal>13</ordinal>
+            <local-type>real</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[COVID_intl.csv_4DC96A39D6354AC991C731C6FD5B90C6]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Population_Count</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Population_Count]</local-name>
+            <parent-name>[COVID_intl.csv]</parent-name>
+            <remote-alias>Population_Count</remote-alias>
+            <ordinal>14</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[COVID_intl.csv_4DC96A39D6354AC991C731C6FD5B90C6]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>People_Hospitalized_Cumulative_Count</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[People_Hospitalized_Cumulative_Count]</local-name>
+            <parent-name>[COVID_intl.csv]</parent-name>
+            <remote-alias>People_Hospitalized_Cumulative_Count</remote-alias>
+            <ordinal>15</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <approx-count>1</approx-count>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[COVID_intl.csv_4DC96A39D6354AC991C731C6FD5B90C6]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Data_Source</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Data_Source]</local-name>
+            <parent-name>[COVID_intl.csv]</parent-name>
+            <remote-alias>Data_Source</remote-alias>
+            <ordinal>16</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[COVID_intl.csv_4DC96A39D6354AC991C731C6FD5B90C6]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Prep_Flow_Runtime</remote-name>
+            <remote-type>135</remote-type>
+            <local-name>[Prep_Flow_Runtime]</local-name>
+            <parent-name>[COVID_intl.csv]</parent-name>
+            <remote-alias>Prep_Flow_Runtime</remote-alias>
+            <ordinal>17</ordinal>
+            <local-type>datetime</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[COVID_intl.csv_4DC96A39D6354AC991C731C6FD5B90C6]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>F19</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[F19]</local-name>
+            <parent-name>[COVID_intl.csv]</parent-name>
+            <remote-alias>F19</remote-alias>
+            <ordinal>18</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <approx-count>1</approx-count>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[COVID_intl.csv_4DC96A39D6354AC991C731C6FD5B90C6]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>https://data.world/covid-19-data-resource-hub/covid-19-case-counts/workspace/file?filename=COVID-19+Cases.csv</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[https://data.world/covid-19-data-resource-hub/covid-19-case-counts/workspace/file?filename=COVID-19+Cases.csv]</local-name>
+            <parent-name>[COVID_intl.csv]</parent-name>
+            <remote-alias>https://data.world/covid-19-data-resource-hub/covid-19-case-counts/workspace/file?filename=COVID-19+Cases.csv</remote-alias>
+            <ordinal>19</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <approx-count>1</approx-count>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[COVID_intl.csv_4DC96A39D6354AC991C731C6FD5B90C6]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Case Type' datatype='string' name='[Case_Type]' role='dimension' type='nominal' />
+      <column caption='Combined Key' datatype='string' name='[Combined_Key]' role='dimension' type='nominal' />
+      <column caption='Country Region' datatype='string' name='[Country_Region]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' />
+      <column caption='Data Source' datatype='string' name='[Data_Source]' role='dimension' type='nominal' />
+      <column caption='Fips' datatype='string' name='[FIPS]' role='dimension' type='nominal' />
+      <column aggregation='Avg' datatype='real' name='[Lat]' role='measure' semantic-role='[Geographical].[Latitude]' type='quantitative' />
+      <column aggregation='Avg' datatype='real' name='[Long]' role='measure' semantic-role='[Geographical].[Longitude]' type='quantitative' />
+      <column caption='People Hospitalized Cumulative Count' datatype='string' name='[People_Hospitalized_Cumulative_Count]' role='dimension' type='nominal' />
+      <column caption='People Total Tested Count' datatype='string' name='[People_Total_Tested_Count]' role='dimension' type='nominal' />
+      <column caption='Population Count' datatype='integer' name='[Population_Count]' role='measure' type='quantitative' />
+      <column caption='Prep Flow Runtime' datatype='datetime' name='[Prep_Flow_Runtime]' role='dimension' type='ordinal' />
+      <column caption='Province State' datatype='string' name='[Province_State]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+      <column caption='COVID_intl.csv' datatype='table' name='[__tableau_internal_object_id__].[COVID_intl.csv_4DC96A39D6354AC991C731C6FD5B90C6]' role='measure' type='quantitative' />
+      <column caption='Iso2' datatype='string' name='[iso2]' role='dimension' type='nominal' />
+      <column caption='Iso3' datatype='string' name='[iso3]' role='dimension' type='nominal' />
+      <drill-paths>
+        <drill-path name='Country_Region, Province_State'>
+          <field>[Country_Region]</field>
+          <field>[Province_State]</field>
+        </drill-path>
+      </drill-paths>
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/Reshma/AppData/Local/Temp/TableauTemp/#TableauTemp_05np1xy1ggi5dy1bkbm661nmnmr8.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='11/17/2025 12:32:42 AM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>Case_Type</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Case_Type]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Case_Type</remote-alias>
+              <ordinal>0</ordinal>
+              <family>COVID_intl.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>2</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[COVID_intl.csv_4DC96A39D6354AC991C731C6FD5B90C6]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>People_Total_Tested_Count</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[People_Total_Tested_Count]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>People_Total_Tested_Count</remote-alias>
+              <ordinal>1</ordinal>
+              <family>COVID_intl.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>17459</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[COVID_intl.csv_4DC96A39D6354AC991C731C6FD5B90C6]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Cases</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Cases]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Cases</remote-alias>
+              <ordinal>2</ordinal>
+              <family>COVID_intl.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>3767</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[COVID_intl.csv_4DC96A39D6354AC991C731C6FD5B90C6]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Difference</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Difference]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Difference</remote-alias>
+              <ordinal>3</ordinal>
+              <family>COVID_intl.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>1078</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[COVID_intl.csv_4DC96A39D6354AC991C731C6FD5B90C6]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Date</remote-name>
+              <remote-type>133</remote-type>
+              <local-name>[Date]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Date</remote-alias>
+              <ordinal>4</ordinal>
+              <family>COVID_intl.csv</family>
+              <local-type>date</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>133</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[COVID_intl.csv_4DC96A39D6354AC991C731C6FD5B90C6]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Combined_Key</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Combined_Key]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Combined_Key</remote-alias>
+              <ordinal>5</ordinal>
+              <family>COVID_intl.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>18681</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[COVID_intl.csv_4DC96A39D6354AC991C731C6FD5B90C6]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Country_Region</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Country_Region]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Country_Region</remote-alias>
+              <ordinal>6</ordinal>
+              <family>COVID_intl.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>932</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[COVID_intl.csv_4DC96A39D6354AC991C731C6FD5B90C6]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Province_State</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Province_State]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Province_State</remote-alias>
+              <ordinal>7</ordinal>
+              <family>COVID_intl.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>388</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[COVID_intl.csv_4DC96A39D6354AC991C731C6FD5B90C6]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Admin2</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Admin2]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Admin2</remote-alias>
+              <ordinal>8</ordinal>
+              <family>COVID_intl.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>8415</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[COVID_intl.csv_4DC96A39D6354AC991C731C6FD5B90C6]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>iso2</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[iso2]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>iso2</remote-alias>
+              <ordinal>9</ordinal>
+              <family>COVID_intl.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>1145</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[COVID_intl.csv_4DC96A39D6354AC991C731C6FD5B90C6]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>iso3</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[iso3]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>iso3</remote-alias>
+              <ordinal>10</ordinal>
+              <family>COVID_intl.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>1145</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[COVID_intl.csv_4DC96A39D6354AC991C731C6FD5B90C6]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>FIPS</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[FIPS]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>FIPS</remote-alias>
+              <ordinal>11</ordinal>
+              <family>COVID_intl.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>16551</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[COVID_intl.csv_4DC96A39D6354AC991C731C6FD5B90C6]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Lat</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[Lat]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Lat</remote-alias>
+              <ordinal>12</ordinal>
+              <family>COVID_intl.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>18039</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[COVID_intl.csv_4DC96A39D6354AC991C731C6FD5B90C6]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Long</remote-name>
+              <remote-type>5</remote-type>
+              <local-name>[Long]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Long</remote-alias>
+              <ordinal>13</ordinal>
+              <family>COVID_intl.csv</family>
+              <local-type>real</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>18039</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[COVID_intl.csv_4DC96A39D6354AC991C731C6FD5B90C6]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Population_Count</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Population_Count]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Population_Count</remote-alias>
+              <ordinal>14</ordinal>
+              <family>COVID_intl.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>17686</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[COVID_intl.csv_4DC96A39D6354AC991C731C6FD5B90C6]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>People_Hospitalized_Cumulative_Count</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[People_Hospitalized_Cumulative_Count]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>People_Hospitalized_Cumulative_Count</remote-alias>
+              <ordinal>15</ordinal>
+              <family>COVID_intl.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3445</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[COVID_intl.csv_4DC96A39D6354AC991C731C6FD5B90C6]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Data_Source</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Data_Source]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Data_Source</remote-alias>
+              <ordinal>16</ordinal>
+              <family>COVID_intl.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>1</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[COVID_intl.csv_4DC96A39D6354AC991C731C6FD5B90C6]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Prep_Flow_Runtime</remote-name>
+              <remote-type>135</remote-type>
+              <local-name>[Prep_Flow_Runtime]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Prep_Flow_Runtime</remote-alias>
+              <ordinal>17</ordinal>
+              <family>COVID_intl.csv</family>
+              <local-type>datetime</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>1</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[COVID_intl.csv_4DC96A39D6354AC991C731C6FD5B90C6]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>F19</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[F19]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>F19</remote-alias>
+              <ordinal>18</ordinal>
+              <family>COVID_intl.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>1</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[COVID_intl.csv_4DC96A39D6354AC991C731C6FD5B90C6]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>https://data.world/covid-19-data-resource-hub/covid-19-case-counts/workspace/file?filename=COVID-19+Cases.csv</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[https://data.world/covid-19-data-resource-hub/covid-19-case-counts/workspace/file?filename=COVID-19+Cases.csv]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>https://data.world/covid-19-data-resource-hub/covid-19-case-counts/workspace/file?filename=COVID-19+Cases.csv</remote-alias>
+              <ordinal>19</ordinal>
+              <family>COVID_intl.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>1</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[COVID_intl.csv_4DC96A39D6354AC991C731C6FD5B90C6]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='COVID_intl.csv' id='COVID_intl.csv_4DC96A39D6354AC991C731C6FD5B90C6'>
+            <properties context=''>
+              <relation connection='textscan.0o4z32v0snp4jq1brx9mz0iehy68' name='COVID_intl.csv' table='[COVID_intl#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+                  <column datatype='string' name='Case_Type' ordinal='0' />
+                  <column datatype='string' name='People_Total_Tested_Count' ordinal='1' />
+                  <column datatype='integer' name='Cases' ordinal='2' />
+                  <column datatype='integer' name='Difference' ordinal='3' />
+                  <column datatype='date' name='Date' ordinal='4' />
+                  <column datatype='string' name='Combined_Key' ordinal='5' />
+                  <column datatype='string' name='Country_Region' ordinal='6' />
+                  <column datatype='string' name='Province_State' ordinal='7' />
+                  <column datatype='string' name='Admin2' ordinal='8' />
+                  <column datatype='string' name='iso2' ordinal='9' />
+                  <column datatype='string' name='iso3' ordinal='10' />
+                  <column datatype='string' name='FIPS' ordinal='11' />
+                  <column datatype='real' name='Lat' ordinal='12' />
+                  <column datatype='real' name='Long' ordinal='13' />
+                  <column datatype='integer' name='Population_Count' ordinal='14' />
+                  <column datatype='string' name='People_Hospitalized_Cumulative_Count' ordinal='15' />
+                  <column datatype='string' name='Data_Source' ordinal='16' />
+                  <column datatype='datetime' name='Prep_Flow_Runtime' ordinal='17' />
+                  <column datatype='string' name='F19' ordinal='18' />
+                  <column datatype='string' name='https://data.world/covid-19-data-resource-hub/covid-19-case-counts/workspace/file?filename=COVID-19+Cases.csv' ordinal='19' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='Sheet 5'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='COVID_intl' name='federated.0n2db0a0r4vkfu1ahc7vq1pt2ab1' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0n2db0a0r4vkfu1ahc7vq1pt2ab1'>
+            <column caption='Case Type' datatype='string' name='[Case_Type]' role='dimension' type='nominal' />
+            <column caption='Country Region' datatype='string' name='[Country_Region]' role='dimension' semantic-role='[Country].[ISO3166_2]' type='nominal' />
+            <column caption='People Hospitalized Cumulative Count' datatype='string' name='[People_Hospitalized_Cumulative_Count]' role='dimension' type='nominal' />
+            <column caption='Province State' datatype='string' name='[Province_State]' role='dimension' semantic-role='[State].[Name]' type='nominal' />
+            <column-instance column='[People_Hospitalized_Cumulative_Count]' derivation='CountD' name='[ctd:People_Hospitalized_Cumulative_Count:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Case_Type]' derivation='None' name='[none:Case_Type:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Country_Region]' derivation='None' name='[none:Country_Region:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Province_State]' derivation='None' name='[none:Province_State:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0n2db0a0r4vkfu1ahc7vq1pt2ab1].[none:Country_Region:nk]'>
+            <groupfilter function='member' level='[none:Country_Region:nk]' member='&quot;US&quot;' user:ui-domain='cascading' user:ui-enumeration='inclusive' user:ui-marker='enumerate' />
+          </filter>
+          <slices>
+            <column>[federated.0n2db0a0r4vkfu1ahc7vq1pt2ab1].[none:Country_Region:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.0n2db0a0r4vkfu1ahc7vq1pt2ab1].[none:Province_State:nk]' />
+            </encodings>
+          </pane>
+        </panes>
+        <rows>[federated.0n2db0a0r4vkfu1ahc7vq1pt2ab1].[ctd:People_Hospitalized_Cumulative_Count:qk]</rows>
+        <cols>([federated.0n2db0a0r4vkfu1ahc7vq1pt2ab1].[none:Country_Region:nk] / ([federated.0n2db0a0r4vkfu1ahc7vq1pt2ab1].[none:Case_Type:nk] / [federated.0n2db0a0r4vkfu1ahc7vq1pt2ab1].[none:Province_State:nk]))</cols>
+      </table>
+      <simple-id uuid='{6DEEAD08-9AFA-44BA-8015-FF4686544BE9}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='Dashboard 1'>
+      <style />
+      <size maxheight='860' maxwidth='650' minheight='560' minwidth='420' />
+      <zones />
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <size maxheight='700' minheight='700' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='8' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98140' id='7' param='vert' type-v2='layout-flow' w='97538' x='1231' y='930' />
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{6A3D26DB-0EB0-45C5-88EB-1F9C32F5AD5E}' />
+    </dashboard>
+  </dashboards>
+  <windows saved-dpi-scale-factor='1.25' source-height='37'>
+    <window class='dashboard' name='Dashboard 1'>
+      <viewpoints />
+      <active id='-1' />
+      <simple-id uuid='{6BD22F01-F9D5-4C71-AF4F-323BBD355518}' />
+    </window>
+    <window class='worksheet' maximized='true' name='Sheet 5'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card pane-specification-id='0' param='[federated.0n2db0a0r4vkfu1ahc7vq1pt2ab1].[none:Province_State:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.0n2db0a0r4vkfu1ahc7vq1pt2ab1].[none:Case_Type:nk]</field>
+            <field>[federated.0n2db0a0r4vkfu1ahc7vq1pt2ab1].[none:Country_Region:nk]</field>
+            <field>[federated.0n2db0a0r4vkfu1ahc7vq1pt2ab1].[none:People_Hospitalized_Cumulative_Count:nk]</field>
+            <field>[federated.0n2db0a0r4vkfu1ahc7vq1pt2ab1].[none:Province_State:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{90E722D1-D1D7-4FFE-981D-B291BADB52BE}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='Dashboard 1' width='192'>
+      iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAACXBIWXMAABJ0AAASdAHeZh94
+      AAACF0lEQVR4nO3TMQEAIAzAMIZ/z0MGRxMFfTq7uweCZmbu7wj4yQCkGYA0A5BmANIMQJoB
+      SDMAaQYgzQCkGYA0A5BmANIMQJoBSDMAaQYgzQCkGYA0A5BmANIMQJoBSDMAaQYgzQCkGYA0
+      A5BmANIMQJoBSDMAaQYgzQCkGYA0A5BmANIMQJoBSDMAaQYgzQCkGYA0A5BmANIMQJoBSDMA
+      aQYgzQCkGYA0A5BmANIMQJoBSDMAaQYgzQCkGYA0A5BmANIMQJoBSDMAaQYgzQCkGYA0A5Bm
+      ANIMQJoBSDMAaQYgzQCkGYA0A5BmANIMQJoBSDMAaQYgzQCkGYA0A5BmANIMQJoBSDMAaQYg
+      zQCkGYA0A5BmANIMQJoBSDMAaQYgzQCkGYA0A5BmANIMQJoBSDMAaQYgzQCkGYA0A5BmANIM
+      QJoBSDMAaQYgzQCkGYA0A5BmANIMQJoBSDMAaQYgzQCkGYA0A5BmANIMQJoBSDMAaQYgzQCk
+      GYA0A5BmANIMQJoBSDMAaQYgzQCkGYA0A5BmANIMQJoBSDMAaQYgzQCkGYA0A5BmANIMQJoB
+      SDMAaQYgzQCkGYA0A5BmANIMQJoBSDMAaQYgzQCkGYA0A5BmANIMQJoBSDMAaQYgzQCkGYA0
+      A5BmANIMQJoBSDMAaQYgzQCkGYA0A5BmANIMQJoBSDMAaQYgzQCkGYA0A5BmANIMQJoBSHtb
+      egWA0FAUAAAAAABJRU5ErkJggg==
+    </thumbnail>
+    <thumbnail height='192' name='Sheet 5' width='192'>
+      iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAACXBIWXMAABJ0AAASdAHeZh94
+      AAAgAElEQVR4nO2d2Zdcx33fP3fvvXt6evYdBEAQJEFx0S6KomnRiizLcRz7JE7i5+Qx/0P+
+      g7zo+CGxdZyT2LFPREu2jyRTu0SJEAiSIEHsmBnMDGbtnt6771Z5aGC2vn1ngMHs9eHBObw1
+      de+tW12/Wr/1K0UIIZBITijqQSdAIjlIdm0AQgjK5fKTSIvkhOH7/p48VwifnXZsZAsgYW7y
+      Om+99Y+s1mx8P7jg3Lp1KzD85pWLfOett7g9s4QQYlPBm7p9GxeCC6MQvPvuRQCalRXe+s5b
+      3J5ZDIgmEAKq+Xm+/e1vc/X2vY5xHnL18iUqtgdujb/7m7/hx7+8iNgYd/1O9MCvkpwo3rty
+      nW988w+4efkdfjq9QFcuQyQ1RGlhmtXFBaro2KVFHP9f8csf/RPZ7kGeOTeBk5ygOHefXG+K
+      uzdv8O7Pfkiiuw+/tMxqE8b6upldmGZpMU93VxfTS0VyfSO8+eoruPUVFCsNwKV3fs0Xfu/r
+      5HSH//e3/wujq5/5W7f4wuuv8sHlD0j3DPP1332VbLabbqXAby4XqJULzE/PYqWzKI08rpHh
+      3/7h11EUWK3bnDd1cMrUHY35e5N89+9vksoNsrSYJ5KIEYsmwLNlCyCBrpjOpfc+4P5KkVyu
+      i2q1ztTtm6yUKmT7Rsil44yOjBCPx5g4/yLf/P3X+fvv/ZzzY12gqNTKVVIpi9m5BVRdwXEF
+      jt2g2WxSrtXpySYpl2qcv/Ayvl0F4JOPbvDMs2cBGBrs5b2Ll7h9/SMqJGnWyoxPDHL146vc
+      v7+Apq3X071j53jvx//MU+fOoltRhOdwf3YGVA2A5uosVnoQRWnFt6Ix/uCbf0A81cOnn5vA
+      iqfxXHCKs6jRDMpuZ4GEEFQqFZLJ5G4eIzlAfM9lJV8gk0mzulokm82yWigQjSfQVBUhfDRF
+      ULM9IpZJvbTMBzfm+PIXXsFpNtFNk0a9gWfX8fUINz74NVN5m2989SvoukqhUKYrk0IoKr7n
+      YZkGF397iU9/+pUHKRAUVlaIxBNUK1XiiRi1SoVYMoNTL6MYEZLxGI1GA03Y/Msv3uOrX36R
+      n/3qCp//wmcRTp2GC13pFFc/uMT4s58ibmggfBq2S8QyaTabWKbJamEFK5ZC8W0UIyINQHIA
+      CIHn+2ia9sQf7Xkeqqah7DC+HANI9h9F2ZPCDzzyc+UYQHKikQYgOdFIA5CcaKQBSE400gAk
+      Tx4hmLs3yez8Utuf3EaF21OzlEqlbR9TKa5ge3uRwHXkLJDkiePUVrG1BON9WW7fuIajmMR0
+      QaVSJx4VVJUcqUaTm7NXSGez3F8o4XsNEuksmlfH06LEDcHi0iJnnuvG3JsJI0C2AJI9QNU0
+      mo0Gvmfjq1FMfDxFYyCbQI/GyeW6qdVqGNEEvV1R0rlhYvEYpirIFwpoQKXpMtCb2/O0yoUw
+      yZ6QX5qn7mnEDIGLSTIWQVMFPoBmIRwbFEHE1Kk7CsKzUVWFRrVCzYFkRGW10mBwcAhtD6vp
+      NQMol8s7lpBupV6vE41Gn2jCJJL94BFaAEGxUEAxIuiKR73p0Z3NyBZAcqTZceMi3Ab3l4tY
+      psHs7BzRaGQv0yWR7As7712pJumYzo2bd+jOZrh+9RrOHiZMItkPdmwAvu/SaNik0inqtQax
+      VErOoUqOPHIWSHKikesAkhON7MXshEIeVlbWr/v7IXF8Wjz33ruI8vzatX7mqyjGyZjWlgaw
+      E+5Nw28vrl+//saxMgDn8l/j3v7R2nV8+NMnxgBkF0hyonkiLcDNmTz/8we/WLv+nRfH+aMv
+      P/MkHr0t7/3gv1ItTgGgqjpf/OO/3Zf3SlpcyV/iveV31q5fG/ga1tIdbl361lrY6Zf/MwOn
+      3jyI5G3Ljg1A+A7Xr98h199PJT9PxVZ49pmWW4uG7TK9UFyLW6g0nnxKO1AtTlEptJw2Kars
+      0e03NbfKcmPdoZXtNVEbxbXfBMBpFoNuPRTs3AA8DxRBtVpBKFFylkddCEzPQ4jNLu5838d1
+      3R0+2Eef+vH6ZSSD1//yTpPVxo7f24HmBx9iX7u2dh37ylcwfH9TX9HzfcQu33NQ3FppUrHX
+      f68L/dE2DZjnefg7/L6t7g0932sLe6TysM/s3AAUhYhlUSqW0YVDyYMeRWm5oFA2DyVUVUXX
+      d/hoz4F7v1y7VNKj6MOf3Wmy2tjxeztQvnaN8ne/t3YdvXABVd38fZqqwi7fc1DcLZRYrKyv
+      4b8wGEdRNjsR0TQNdYff1543WlvYI5WHfWbHqdJ0i9GxsbXMEqI1gpa+1SVHmUcyy42WrezU
+      85BEcoiR06CSE400AMmJJrALZJeXuJP3UCvzDJ6+QMKSdiI5ngSW7Jmpu3z84fsU6hA1ZWdf
+      cnwJNIDh0TGqxTz5fB7PlwYgOb4EGoCmGzteCJFIjjKBBqBoFgO9WRr1upznlxxrgke3qkbf
+      wABuvUjDWV/Wdu0ay/kSq/ll7i+0u72TSI4agbNAiqpRWlmiZ+wcqYczQEJwb2qSuoih+XUG
+      h0c3nAq4uZ0QQuz8CEyxWWcjBIhdHJ+566M3Rfu3CCE2nTgihNhVGg8TW092fBi203xsu/fB
+      f1sC9+xI1N0SaAD1wiwVPUtkdYbVxgW6ojrN6irVpk+lUeK5p8eZvHmLs5+6gLbliMqH7HSr
+      sbKLe4PY7cH3W+8WtL6vzQB2+Z7DQtB3CERbRfBIz9ta/g9xfgUaQMnWyZlNFqsWcavlmdRK
+      dPHcsykKxSrlYpF4thtDUUBV28RUyiMdgbO5ZlCURz/mZiO7PXpn67eoioqqbk6jqqqwR0f8
+      7DeqquIHffMOvy8ov9rKg7p3RyLtlsAxwMWLl3jhlc8SU5s0nA2Wq2h0ZVIMDI8wMTa844PI
+      JJLDSqABfO6V5/nR22+THXt2fQwgkRxDArtAPYMTfDGWQbGirf6vrOoPPbX8IsJvnSahKBqx
+      7t7dPbC6CM0Nh1ikRkC3dvfMQ4LvetRuzwEdB8EzfOc7PyXTm+HVN75OV1S2Aoed2cu/xGu2
+      tqJqVoQzb/zR7h44/UuYv7x+/cp/geTA7p55SPDrTSb/4rtABwOwEt309CRRY12kIrLwS44v
+      wRtiVI1EMsHd2WmazueJmdIIJIeMxQV479L69enTcPrsIz8m0ACE59K0XT77+S8RNeQAQHII
+      aTRgbnb9urfvsR4TWLVPT01Rq1W5dvVjbKkGlRxjAg3AUpqIWA7Dr9PcoAXyfZdavUmzXqVU
+      qe1bIiWSvSKwC5To6mOsGaG768yG3WCC2clbrNomJjb4EDt/jsO5vieR7IxAA4gYCr/46dsk
+      0t38yZ/+O+KmQrNSYLnYwPYbxDNdRPGwn4RjLN/dlAghBN4u9iLs1gHTVpGb53v44og5xhIh
+      +RDgBCvIMRZCbPlmL/CbD8oxluL7mypfX/g73sPieeunbwcagB5J8JXXXuPO5AyqIgAFM97F
+      CxcSLCwV8ZoVKq5Kf0u4s0vHWJszX1GUXTlR2q0DJiXI0dOWAnLoHWMpIfkQ4ARLBDnG2hqm
+      aoHffGCOsba+Q1F37Mxro44r4A6PH7/9Iwo1ByOSWPsYRVFQNJOB/h6gZy324dT4HW9uX35n
+      rdU1IzFGz794wCk6ugQYgMbrb/wuP3z7xywVVvFFqwWQHB5+/n//B77Xau4zfYPSAHZB6AqX
+      69q4nqzjJceXQAPwfRfHE4yOnyKiy1VgyfElsHQLt8HCyuH16S6RPCmCDcB3yeT6GR0ZRpXd
+      f8kxJtAA9GiGlOFw++7k1llKieRY0cEtisHI6BiN1SUa7uHczS+RPAmCVw48h6m7d9DiXUR1
+      2QfaDZWbM0x+6x/Wrrtfe4GBb37xAFMk2UigAfzgJ7/ga1//Br/5yQ+oOoKMpuC7NlPT96jb
+      Ah2bWLqb4YHHk6BKJIeFQAPoTZq89dZbYCZ4xWq1AKpuEjFUqrZPPB6jsJKnv78XpBYolK26
+      GCHEE9XFiCDdj9QChbKtFuilL7zOS1vCXLtO3RHoqgChtDLtgf8fqQXqzFZdzG6/bytKkO5H
+      aoHC2U4L9JPv/T3Xl2yiquCP/+w/EjcUdDPKxMTEWqzBkZZAQk4SSY4yAbNAGl964/fIpeLE
+      4jGUDUVcUZRN/ySSo05nnUOzSc/AoKzhJceawE6T7zk07Qa370zzmc98br/TBMBf/Oq/4z5w
+      9NQVy/LvX/rzA0mH5HgTaACaZjD+7KcY7UlwUFLoX979GY7XOtF8KD0sDUCyJwSrQe0q5UqJ
+      f/nRT3DkQrDkGBN8SuTCKs3iMqncAJbc9S45xgQYgMedWzexXb819ysneyTHmMBp0N/52tcZ
+      7MkSi8Vk+ZccawIHwc3CHNPLReKRCA3Xx9TUNS2QFUuh+w0qjsKpseH9Tq9E8kQJNAAjluKl
+      l17h/t3raA+aAFU3iVkGxWoFHQUTn4YQ6PugBQrUu3RAaoGQWqBt2FYLdOfaR7xzY4XBXAbj
+      gQX4nkt33wBL12+gGBYuAnWftECBepcOSC0QUgu0HeFaINATObqjKzSaNuujYJ+Ze7MMDI1i
+      4lBzwURqgSRHm0ADGJs4xeTkFEqsi4dOIVTNZHyDGC65L8mTSPaWwHUAp7JMRUnQWJ5kcj6/
+      32mSSPaN4E3xkSQRr8T1qSXqlVJQFInkWBBoAG69TLXu8uzzzzA8MrLfaZJI9o1AAzASWWKW
+      husqxOX5YJJjTGDpbpaXqRHFqxeo2lINJzm+BM4CVWyV8b4UmAMkTKmGkxxfOq2W8MnNm3zx
+      i1/e39RIJE+YZqPOrU8+XrtOd2Xp7+5fuw40gFvXP2JpYYnL71+hb2AIjdZK8NTkJHo0iS5s
+      PNWUfoEkhx7XcZibnlq79n1/ewP4/Gtv8ukvvA6qurZqrKgaA/29TM4ug1sllsq1dDtSCxSK
+      1ALtnxaoWioxeef2WlhXdzepZGrTfcIX22uBmuVF/u7vvk9uZJDPv/o6KUvFdxpcuzXF0+ee
+      xrNtZqemcIYHMKQWKBSpBdo/LVB+ZZn//Vd/uRb2+S+9yu+8+eameIra0q89JFgLZEaJJ0yK
+      5QaRB75BFU2nL5elWq1h4NI9OCS1QJIjT7BjrLd/hKtoWIaGeCCGUzWDgaGhfU6eRLK3BO8I
+      e/NrpBMxEqkMhirreMnxpaMYrq7GsVemuDWzvN9pkkj2jWAxXLyLxVvvc3e5geI19jtNEsm+
+      ETgIbhQXGH3hNSK1WXK9A/udJolk3whsAaLd4/TqFWL9p8lEn/D0lURyiAgWwxXn+PCjO8zf
+      u0OxKcVwkuNLYPWumnHiCRO0KAnz6HkGclYvIZzVtWuj+zUUVbZkknaCzwj7/g9xBPzeV15F
+      XzsoWFApldCsGJpwaHoKyXh0H5O6c+ylt/EqN9aujewX6aj7k5xogneE2Q0qpQL/9M/fp/lA
+      NuF7HrVGkzu3b3F3cprZqUm8oJslkiNEQLXo87Vv/jGKbmIZ639WVJVKsUDf4ACllSJRPJpC
+      YB5CMVywuGtn90sx3NEVw3nelvcK0Ra2AzGcyz/+n29TivZz7tQIr7z8MoYGbrNKpeZgNRwM
+      3aPsKvQrChxCMdzW45s0TUPRdna/FMMdXTGcpm0NU9rCdiCGM/nXf/afePfS+yRSmTW/QEYk
+      yYUXnnsQp2ctthRKrFNaLTAzeWftundgiMgBpkeyPR3k0EsUbIP63Y9ZHRujS64F7Ih6rcrs
+      1OTadTQWJ6IkDi5Bkm0JXgjLDpMzm0Rzo6QjsvBLji+BpVt4Lk9feAXVq+P5AlU7emsBEslO
+      CN4TfOXX/OzaCrmYwZu//401D9ESyXEj0ADGz5znN5+8jRXrQlelY6yjynd/eZ3VSkvNq6oq
+      /+Grz+/qee/PXuL6wtW166+c+equnncYCDQABUG1WifXE/RXyVHhBxfvML1YBEDXdm8AH9+/
+      wj9e/c7a9XMDL8ARdxsVfE6wleCpsQG8Y9TzmS7kKTXW9zac7e3F3OHawEEhhKC2VF671gyd
+      SFfsAFN0/AhuATSTZ84/y5XLl6g7rTPCjjp/9e6veWfy7tr1X/7Zn9ObPNynHAjPZ/LtT9au
+      Yz1JJn73/AGm6PgRWLKF8Ln+8QeY2WGSVqsZEL7LR+/9iuWKy81rV5m5v7CvCZVI9oLghbDS
+      IhWSmPkZyo2XSEc1FFVnaKAfRwhisRir+QL9/b2wj1qgH879Aw2vDoClRXhz8A/bHtdJCxQU
+      FpTG3WiB/K1aFN/HVwK0QNU63NlQgWTiMNDVnpatOpYAHVGYFkhsWad3XXd3WiCxNW/av+9R
+      tECT+Tx//d7FtevPj43zxpmn2+IFsYdaILCS3ZjehwgzRcxqZYPvOdyfX4K0RdpQ8D0P9vmQ
+      vKnKbapuq08c0+OB7+ioBQoIC7p/N1ogdasWRVVRlXYtkCbAXVnv2yuGHpgWf4vedsc6qQdh
+      ypZTnnVd35UWaOvvrKnqrrRAFcfm3Q0r5yOZzM7Lzd5pgcCurBDrncCszlCzBemIgqoZnH/x
+      s0CrJhocbh2fJ7VAkqNM4Bggkhkiq1eJ9YyTstqjKIrSVqNKJEeRwBbAdxoMnjqP6lSwPYGl
+      y8IuOZ4EGsDtjy7y8+sr9KaivPHm1/Y7TRLJvhFoAKOnzvBS/BQxewlPCEC2AJLjSaABGPEu
+      Fu78GKFHmXj28Qq/7frMley164SlkYsbj5dKyZHHt/N41fXNQmr0cDhaDjQAr1mlUCyTzkYQ
+      4vEMoGJ7/PROce36qe4IX5pIP14qJUcer3qH+uS31q6tgX8DXDi4BD0gcBZIQVCu1PY7LRLJ
+      vhNoAPfmlujLpbFtW87zS441wYPgkWHMriG0ZqG1rK2pCN/l2kcfMHD6BYrzd6jYCufPndnv
+      9EokT5RAA7hz7QN+dWOFwVyG1wbGAFBUnf6eLmzPxSdCt+lRD/ELtFUX09EfzuP6Berg++Yo
+      aIE2alFaYcFameOkBWoLE35LTrMp3s59Ju2pFmji6edo6tNc+eQO/oO88T2Hubn7+JkIer1I
+      2YMeRUHtoAXaqovp6A/ncf0CdfB9cyS0QJqGuyksWCtznLRAbWGKiqppW+I9gs+kvdQCCSG4
+      fPkjzpw7jeu31gEUVeeZT33uQQb2IURrM5AcI0iOMoGD4JnZedKpKPOLBYwHFqQ8qO1b1qxt
+      siKJ5KgSaACr+SUU3cQwIxhHfzOYRNKR4EHw9DwvvPQyH713kYoNKWu/k3XycJsO0+/dWruO
+      dSXpPS2Pp9prAg3gpZdeoFipcOrZTxGT6oV9wanbXPne+u6o/mdGpAHsA8GzQKfP7Xc6jhyN
+      ep1KpbJ2nUhIH6BHkcPtF+QQ8+H7l/nO3/7N2vUf/smfMj4+doApkjwOcogrOdFIA5CcaB7L
+      AIqFFe4vLD/ptEgk+85jGcDC4hKpZBwhxAMdyeb14ICgB+Ei8N+mOA/ibRdGWJjYWbzAtLS9
+      W2wNCoyHCIrX9toO4aJNtwPteRMYJsLyZuvvEhSv/afqkJr25xGcX+0/AG1PFAHfIkTn36X9
+      X0Ca21/bntdb8usxDEAw0N/P7U+uY0NgYhACX7QLuR6Kojb92xKPB/G2JrotjM5hWzPbF37b
+      b+KLgLT4fvsP7wf9UDsMQ+AHxtuaNy0h2M7CdpAPgsBv8X2/vcCKgDC/vRD7QfngB1cOO8mb
+      QMPtVEaCfqeAPNwaFlgOt/wmjzULVC6XiHd3YyoKqGqb0ExRlcDD4YLlE/628Vpn8bXf2yms
+      Tfimam3bmrUOco6t96qqirolE1VVbRPNKaqKqm65V1HaRGWK0sobf0uYFphfO8jDoLx5ELZV
+      DKdpWpsYTlVV/ICwtntVNVD0qLR9c3s8RVUCRYFtZUTtVEYCaBPDdShz24Q9hgEoDA6Prl0d
+      ZTHcryZvc3Npce36G+cvyFmBE8aJXgdYrdeYK62uXTu+i1R9nCxkhSc50UgDkJxopAFITjQn
+      egwgORp4pRL5b/3F2nX8jdeJ9eSeyLMfwwAEN69dpeYoXHheHtcj2XuEbVN/772168jzz8HB
+      GYCHbibpNz3qQPQR7hR2DeeTf1i7VlND6KOfe/QkSI4tNdvm2uL9tevueIK9dKL4GAag4TpV
+      llx41FNURbNE80f/bf1Jp74iDUCyiXKzwfevr59FfGFgmKHevdsY9FgLYafPnnvwf0d7IUwi
+      UcQDQUa5XA4US+2EYrlC011fEo9FDKKWTt1df56hKpiKD9UNh8PpUYhkUOzSepiqI4w4K7Xl
+      tfToqk4m2kXFLa2FKYpCQk9h15fwvQdedhSIxAfAK4HvbHhPllKzSWOD06XuWAzH97G99bC4
+      YaI2Gvi1db+oairVkjPYzbUwYUWwPY/ahnixWAxN13HtdY/YumGgCPAr6+cTqxET1TJQnA0+
+      fzQVX4VGqb4eZOoYUROvvv4diqaiWTrV1TwPqx5V04gmM3jN+qa80awohXID96FjKAV60jEa
+      rnjg8v5BunUVpVEAd/3dxPtQfBu89W8RRoKa16Bmr39zKpIGRdD01r8vosVQfQense4Y2Yik
+      0VQdvPVz0dDi2L7O6oazm+OmSUTXqTrr7zU1HUtR8AuF9TxMJFB0HaW5fi+mhaNApby+Sy8S
+      iWBaFk5z/bfTdA1NM/CK1Va2iMct9Q8QQlCpVEhuOXPX931UVV0TQimKghCiTa+xV/E8z0PV
+      NHzPC9SdPIzXEkyJlkYm4HkbC9VD0dlDvdBG3dDGeGFhW7/FcRwMw0QI/4l880Mtzdr3dfhm
+      z/fX0hX+Xh/PF4FOsPY6bzp986b3eh7igb4n7Jtdx8b2BLGItSnenk2Dtl7g8v6vf4tvWZw+
+      9yzpmNkhnuDmtStUyjX6Jp5jqKd9f+3DBE/evk5htUK2f4Tx4b7geL7DxXfepbu/D19oPH1m
+      ouPzlu/PcOf+EslkimfOnm6L9/AHquQX+ejGFPFUkmfPn2tbQGnFExRXC1QrFXzFYHCoP3Ch
+      pfVum+nb0+RLVcbPPk1XIrJ93px6jqFc57wpFZZZXC4QTWYYHuyQN8DsvSnyNZtMPMrIyEjH
+      eEuzs5TtJq6n8PSZU+F5c3OKeDI8b1YL+VYNrZsMDfYHHrvSerfD++9cwo9anDn3HKmoEfA8
+      8N0a1z68QsPo4bnnT2Gq7bndMniHW7fuEjFVUr3DZJPrUzd7vBCmMDQ2QsQ0UIO+dgPZnkFS
+      qTjmNiaZzOTozqYwjZCIis7Zp8/QlckwNNQf+jwzEmVooA/DaDfOjeiGyejYELr2ZNxkeJ6K
+      67sMjwwSNcOfmc72kUrFsbTwTHRdF8OKEjOgUnM6xotGLBqVIqoRPoeXTCcwrAS9ufYzjDei
+      aTojo0OoapiSUyGZiLYMNLKd4kplaHwES9+m3Cg6iqpgu/Y2NbmGoQkajoe1Ja/33ABqjQaG
+      aWIaIZkjYHVlCV+1QjOnWi61ZK9GlGQiHvJahVQmQzQaZX5urmM0z2niChXf80mnUiHf4VO3
+      XXzPI5NJhxwYpZBMxMkvLbO6wWNEEPV6nXQmg+146NsUbE241Oo2bCsVFnhuE8VKkop3Nuhm
+      s0k6lcYIq0SEz82r16jWy8zcX+wcD5ibmmS5WMZpNkMnRRTNoLsrSbFY3mbyRKHWqGNaJoYe
+      9s2Cumdydjy4NVl/nIdmJBju76bRsDf9aU8NYO7eNI1GjVLN2SaBLTcj2xFPpqiUCtTrddwt
+      noW3Ui6tUigUiCaSHeNohoUmHKr1OpVqNeRpKpau4vqwurLI3PxSx5i+bxMxI1SKZTrXwZCI
+      WSwtFaiVClSaYTEhv7IMRoxUQBfyIcX8EvlildXV4ratbaPR2MHsnUJf/yBj4+MM9feGxhw6
+      dYZ01GRsYoLQNkBRyfX24jfqhPmAnrs3TaNeo1x3Q8qNAEVnZGQAx9nOo7SBqbvcXy6TTm5u
+      9fbUAAZHRujp6SOmg+O272RaQ0A6k0ZRfBw3vGBvnHkJo1Ao0dffTz2kJnabVW7cuoMnoFwq
+      d4zXSqNPuVLBRcOzGx2jqXoEI2bR19dDaKdK0TF08FAwQ2s5SGW6iEcNbKdz3qSzPUSsCK+8
+      /ALlYqljPLtWIpXrJxaNhrcA+CzMz3Hn9m3Ktc7fC1CrFImle1i5P7PV2fdmhKBYyKPH4qFd
+      lsGREXp6+4moAiekoqtWKhSWF5mdmw816FKpiKYbRCyzbffcnovh5mdnSWezeH54nVOt1VGA
+      ei28Jcj1DXL27Fm6Up27QE6zRlc2w8Xf/IZktvNynW7FeebcWSxdo6c3fFlPVXUmnjrD8+ef
+      ZnS0feC4hvBZXFhEVbVtalkP1xOomoG+TZXtOA6+765PaXYgFbe4cfMumWznPrsZS6E4DSrV
+      KtVqSGWiaAxPjNFsuuiEvzfTnaO4OIeRSIe2Pp5Tp1CsUS2t4oQ+UjA/M0umO9u2LXRDAolF
+      VHw1wZnTE6E9jFQqRa28ysJSvm0L5x4bgMB3XBYWF9q2zm1CgUw2x6mnJkjGwgdmtdVlrly9
+      RqHUucui6SZWJM6nP/MZkpHw4VGlWMAV7ds6t6JbOlffv8zk9Gx4P1fRyOW6mJmZDX0eikKt
+      Wn2wjTLk3aJVOWiqGl5gAc0wiUct8oViaLxqw8ZQBNVtximapuE0KjTCWm+gUixhRS1W86vb
+      jAF0NMVH0Qz0bUqe57gsLC62ba9cQ/jMzi7geTXuzy9uU9kIzHgXo4M9bfH2fBCc6+vDUNX2
+      DctbKBeWuXnrGovLYX1xEKpG1FCphBzipyqCy7+9yJ27d7d13+ILhWwuSyoRC43XrDdIZdLU
+      qlW2acwwzAhjY8OhtVKpVGVoaADTNLdu090cb3UFw4rgepBJh7tfFEIgUDBDDplwGjV8ITAi
+      UXI927R6msGpsdG2gyy2Eo3HKJYbDPR1h36z77sk41HK5QbhHV2FXH8vuqJ0LjeKytDIIF3x
+      GPml1dDxFsKnvrrMSqlKo7l5vLCnBrCytISnqnR150Kn+sqlMtlcjli0i/6BsJO4hCQAAAjp
+      SURBVNmYByeaIMJPElF0Jk6d4syZM6QS4S1KVy5HcWmRQjF8DKBpOkKIB5vNO+PaFfJzK5Qr
+      VeyQePgemmERjUZDDSCR6mJ0dIyJiQmiIXPErtPg1q27KIqg0Wh2jIfwaDSbeJ6/7QZ0t1ln
+      cbWKtc3kU7VSodmsUSxVQjtLmmZRrjZ56vRw6GAZwFN0LrxwgWS080hKVU1K1Tqnz4xuMw2q
+      IPDJ51fRt54is006dkUm0wWeTWF1XcIQRCKZQNFMhodHiFmdP2V68jbzi3ksK0oiHlKwFQVd
+      Fdy6eZO6HT5DYFgRenp6qJTCuw26aaEoCl3ZrpACK1gtVLC6ouRXCoTN7juOQ9O2WydxhrQo
+      qqZhGAaGYbR5ndgcz6C/vxeBTl9/Z6mwZljEIhYgaDZDTZR4Kk1XIkrI2BuARCqFqSoouhFa
+      oHzPJpWIcvf27LYtwPLcXd65eBk7pPslfIem7TA3Gz4IvvnJFYpN6O/txjD20QBu3bhGpVbF
+      iKZDZzoURWH+3l2u37xJtdG5wA6PjDEyOkIulyNihS8eKYqKIxQMdZuhqOtSLpeJh0yXAlTK
+      RcrlIrNzC6G1XDrbDWi89OJzoS1FIpkik8mQyaTRtpu33AGqqlGtVIhGI6EDUadeZbVcxXW9
+      0JYHWq5eTNOkvs3MW61cQrei6AErsZvSqBkUy1XGJwbDWwDhEE31M9qTomaHdG6U1kq5Z9eY
+      DjGC0+cuMDHUy9LSUttkzJ7uCHv62RdwHZulpSVs18fsMPIRvk9P/yCLy/nQ8WC9VsPQdVZW
+      Vshke0IXSXzfo1RYJhbrPFvk2Y3WOwHLCludFKBHSUVMPCsSWmssL8xTKZeZmZ3nqafGO35O
+      sbDSGsgrGhOnJradCt0JsZjF4uIi/UaUqBXcdbCSXTz/bPjK7kM8zyGfz5NIZ0PjGbpK0/EI
+      H0UJyuUq6XSSpuOG5uHczByOW6dUN8iG5YsQmKaFmckyPtR5MezWJx8yu1Khr6+/bcZtz7dE
+      6obJwGD4lobpOzcoNkHXLeJhNbvwqdZqgd7f2t6r62Sz3cRjnX8WzYyQjBosFso0HEFPd6ZD
+      TJvl5RJ9Q2MUVpbxoUMNpjA4Os7g6Hho2gB6B4Z50jJ3x/FQdZVKqUw2HbJSvgOE7zE/M0d3
+      /xDxDsb0EEW3QruuD5m6fQM1kiIWTyDoXNcNDo9Qr3yCa0ZCp88FPpVqjWxIJQdw6unnGH+o
+      LN7PMcBOGTv9DM8+fZpsMkItZFU0nsrg1CusLC2ykg/vsxdLZRKJRJv2YysPXQiGz1JZxCMe
+      S8tLGPHUtgO4gyIej1EtV4gnd39Yh+faOL7Paj7PwtJKaFy7VkHoFrFYu6BvHYXzF14kk7DI
+      5wsh8QAETrPJfMiKeyuawLKiRCOR0O6mpmsszc+xUii2zeAdmk3xmm7QPzi8bbxMdy+6oWNu
+      I6jq7ckxPbeAakRIJ4NrCKdRBSvF2dMDLC2FZ/bA8Pi2aTtIKsUVHCXCyGDfE9mkpJtRUvEY
+      fjRJuRBWYH18zUJ1q1RresguQcHHH7xHxRb09If3CIqrRZI9A6jRSpt7yI2oepTeXArH90Jb
+      FBA06jUalZb+auNs2qFoAXbK/L1p4l1ZRsbGsBvhy/MLiysMj4zQlepcGyoKLMzfZ7Wwwsrq
+      NlKIQ46umyxOX+P69DJWqMRh52SyXUzevI5uhU0lK6i6Tm9vL7lspy5ki2cuvMjLL73I6FBf
+      aI0diUSp12rEU11EQlbMfK/G9PVJVla3WQdAIRqLks+3rwQfmhZgJySSMe7cuIGKT6YnvBbJ
+      5TLMTN+jZ3CYSIc+rG7FeWpsiFKlEah3P0oYkSjnnn+59f/bdPt2Sn65QHdfH74TVtn43Llx
+      DUcx6B8aIdFRpatgmjtzPDl7bwpXaFQrZRwvh6kHmYugUfcYOjPC/cXitgW5tFrk1OnTbc5y
+      j5YBZHI8k9mZO4xyuUI6k6ZYKNDTFby4VinMM7tQpW90ANt2OhrKUUDTdKLRJ/tz9gwMkKhV
+      yNfCZu1Vzp57hvnFpZagcCBcOboTTp3dmbsdx3FaLf3wSHhXxndQFZX7c/cxIwms9PrEyJHq
+      Aj0K0WiEarVKNGQWKJ7uQcdm8f59iuVwCcZJZHFujqmFFZx6mGbI5+rVT3A8n1j0UZzk7J56
+      tYrjOpTKldBxT73hEEnEicZiZLbsvDtSLcBOKc7PYnYPcLZXZWZmpmM8RdVIp5OUmh6FQoG+
+      bXY+nTR6B/sxVisILayYaLzy2YNwbaMwMDLGwMjYtjE1TQMhsBsNXF+wcWnhWBpANBnn+s0b
+      RHQVMxauLbIsC7tcwIrsbt78OLI4N8+q7WJqGr3dh69yEMLj3uQUrmIwPt65GzR18yrLNUF3
+      V/tuvj3zCiE5+jQrBT68PkVPTw/jo3vpn+3xEL7LpXcvkhsaY3Rk8LH688d2DLAjhM9HF9/l
+      +t27XPn42kGn5tCxsrRKOpvZ7GPpMKGo5HqyzEx37uZux7HsAu0chZ6+PiI9/Qg7REJ8Qukd
+      HiLdaFC1w/dyHBjCx7ObDI6NP/YjTnYLoChomsLywjzzC9ssu58w3GaFn//0p7x/5RPcbfZp
+      HxS+16BWLnHnzsw2C2GdOdFjAM9tUipVyRfyJNLdchZoC816lenpaRwlwvmz7c7FDhZBs9Gg
+      0WjgKzqZdDLc80gHTnQLoGomugLD46fo7agEPZm4zQrvvnsJx1dIh8hJDhLHccgvL3Lz5p3H
+      1j+d6DGAoiggbD64/AGDw8MM9z+qw/fji24lePW1Lx90MkK5e+MqdSL09HQ/9jNOtAEgBMsL
+      eYbHR6iulnj0Ew8kB8kzL7y8Jm573D11J9sAgEg8juJ75Hp2r2GR7CcKur570d+JHgOgKKiK
+      SrlSYXEx3P+l5Hhyog1A+D7xVBzQyXalDzo5kgPgZBuA8BCKTjoRxbLCtvNJjisnegygADMz
+      97Asi5rtkeqwdVJyfDnRLUCzVsEVGlYkSrkYvslecjw50SvBQvjUa3UErLnPlpwsTnYXSFGJ
+      xWW35yRzortAEsn/B2T6Qiu3E5r1AAAAAElFTkSuQmCC
+    </thumbnail>
+  </thumbnails>
+</workbook>

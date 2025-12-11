@@ -1,0 +1,63 @@
+---
+title: "R Notebook for Assignment7 of geolocation"
+output: html_notebook
+---
+
+ 
+Install required packages
+```{r}
+install.packages(c("ggplot2", "leaflet", "readxl", "dplyr"))
+```
+Call libraries
+```{r}
+library(leaflet)
+library(dplyr)
+library(readxl)
+```
+
+Set working directory
+```{r}
+# Set working directory (optional, replace path accordingly)
+setwd("C:/Users/Reshma/OneDrive/Desktop/Subhra Trainings/Healthcare_ANBI/Assignment7/")
+```
+
+load the dataset
+```{r}
+data <- read_excel("Healthcare_Dataset.xlsx")
+print((data))
+```
+
+summary of dataset
+```{r}
+summary(data)
+```
+
+selecting geo fields
+```{r}
+data_geo <- data %>%
+  filter(!is.na(`_Location_latitude`),
+         !is.na(`_Location_longitude`))
+print(data_geo)
+```
+
+```{r}
+# 3. Create a Leaflet interactive map
+
+leaflet(data_geo) %>%
+  addTiles() %>%    # Default OpenStreetMap tiles
+  addCircleMarkers(
+    lng = ~`_Location_longitude`,
+    lat = ~`_Location_latitude`,
+    radius = 6,                     # Size of the dots
+    color = "blue",                 # Outline color
+    fillColor = "red",              # Fill color
+    fillOpacity = 0.7,
+    popup = ~paste0(
+      "<b>Gender:</b> ", Gender, "<br>",
+      "<b>Age:</b> ", `Age`, "<br>",
+      "<b>Marital Status:</b> ", `Marital Status`,"<br>",
+      "<b>Employment Status:</b> ", `Employment Status`
+    )
+  )
+```
+

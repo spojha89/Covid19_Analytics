@@ -1,0 +1,161 @@
+---
+title: "R Notebook for graphs"
+output: html_notebook
+---
+
+Install tidyverse for using graphs
+```{r}
+install.packages("tidyverse")
+```
+
+Calling tidyverse library
+```{r}
+library(tidyverse)
+library(dplyr)
+library(lubridate)
+```
+
+
+
+```{r}
+# Set working directory (optional, replace path accordingly)
+setwd("C:/Users/Reshma/OneDrive/Desktop/Subhra Trainings/Healthcare_ANBI/Assignment4/")
+```
+
+
+Reading csv file to dataframe
+
+```{r}
+df <- read_csv("COVID-19_Reported_Patient_Impact_and_Hospital_Capacity_by_State_Timeseries_20251116.csv")
+print(head(df))
+
+```
+
+select 1000 rows and specific fields to view in bar graph
+```{r}
+df <- df %>% slice(1:1000)
+data_subset <- df %>%
+  select(state, inpatient_beds_used, inpatient_beds_used_covid)
+```
+
+```{r}
+data_subset
+```
+
+
+```{r}
+#Remove null or NA values 
+
+data_subset <- data_subset %>%
+  dplyr::filter(!is.na(inpatient_beds_used),
+                !is.na(inpatient_beds_used_covid))
+```
+
+
+```{r}
+data_subset
+```
+Some of rows are deleted.
+
+```{r}
+# 3. Convert data to long format for ggplot
+plot_data <- data_subset %>%
+  pivot_longer(cols = c(inpatient_beds_used, inpatient_beds_used_covid),
+               names_to = "category",
+               values_to = "value")
+```
+
+
+```{r}
+# 4. Create bar graph
+
+ggplot(plot_data, aes(x = state, y = value, fill = category)) +
+  geom_bar(stat = "identity", position = position_dodge(width = 1.2), width = 1.0) +
+  labs(title = "Inpatient Beds Used vs Used for COVID per State",
+       x = "State",
+       y = "Number of Beds",
+       fill = "Category") +
+  theme_minimal() +
+  theme(axis.text.x = element_text(angle = 90, hjust = 1))
+```
+
+
+Line graph-
+```{r}
+#Check datatypes of dataset
+#sapply(df,class)
+glimpse(df)
+```
+
+
+```{r}
+#Convert date to date type and find year from it
+df$date <- as.Date(df$date, format="%Y %b %d %I:%M:%S %p")
+df$year <- format(df$date, "%Y")
+df$year
+```
+
+
+Let's create a line graph using "All Paediatric Inpatient fields"
+
+```{r}
+
+df_1 <- df %>% slice(1:1000)
+data_subset_1 <- df_1 %>%
+  select(state,year,date,all_pediatric_inpatient_bed_occupied,all_pediatric_inpatient_bed_occupied_coverage,all_pediatric_inpatient_beds,all_pediatric_inpatient_beds_coverage)
+print(data_subset_1)
+```
+
+Remove null/NA from the selected fields
+```{r}
+data_subset_1 <- data_subset_1 %>%
+  dplyr::filter(!is.na(all_pediatric_inpatient_bed_occupied),
+                !is.na(all_pediatric_inpatient_bed_occupied_coverage),
+                !is.na(all_pediatric_inpatient_beds),
+                !is.na(all_pediatric_inpatient_beds_coverage))
+print(data_subset_1)
+```
+
+Out of 1000 rows, we now have 557 rows after null values removal. 
+
+
+
+Convert to column to row to display using bar plot
+```{r}
+df_long_1 <- data_subset_1 %>%
+  pivot_longer(
+    cols = c(all_pediatric_inpatient_bed_occupied,
+             all_pediatric_inpatient_beds
+             ),
+    names_to = "pediatric_bed_type",
+    values_to = "count"
+  )
+
+print(df_long_1)
+```
+
+
+
+Plot line graphs
+```{r}
+ggplot(df_long_1, aes(x = date,
+                      y = count,
+                      colour = pediatric_bed_type
+                      )) +
+  geom_line(linewidth = 1) +
+  labs(
+    title = "All Pediatric Inpatient Beds Over Time ",
+    x = "Date",
+    y = "Pediatric Inpatient Beds"
+  ) +
+  scale_y_continuous(labels = scales::comma) + # Format y-axis with commas
+  theme_minimal() +
+  scale_color_manual(
+        values = c("all_pediatric_inpatient_bed_occupied" = "red", "all_pediatric_inpatient_beds" = "blue"),
+        labels = c("all_pediatric_inpatient_bed_occupied" = "Occupied", "all_pediatric_inpatient_beds" = "Total Available")) +
+  theme(
+    legend.position = "right",
+    axis.text.x = element_text(angle = 45, hjust = 1)
+  )
+```
+

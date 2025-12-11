@@ -1,0 +1,3139 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20252.25.1003.1601                               -->
+<workbook original-version='18.1' source-build='2025.2.4 (20252.25.1003.1601)' source-platform='win' version='18.1' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AnimationOnByDefault />
+    <IntuitiveSorting />
+    <IntuitiveSorting_SP2 />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <SchemaViewerObjectModel />
+    <SheetIdentifierTracking />
+    <_.fcp.VConnDownstreamExtractsWithWarnings.true...VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+  </document-format-change-manifest>
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='cnnhealth' inline='true' name='federated.1xznqz90e2idol16jgzib04eq03o' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='cnnhealth' name='textscan.1ahy56b1s5a1431e1n1fz1tmtwa8'>
+            <connection class='textscan' directory='C:/Users/Reshma/OneDrive/Desktop/Subhra Trainings/Healthcare_ANBI/Assignment6' filename='cnnhealth.txt' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.1ahy56b1s5a1431e1n1fz1tmtwa8' name='cnnhealth.txt' table='[cnnhealth#txt]' type='table'>
+          <columns character-set='UTF-8' header='no' locale='en_US' separator='|'>
+            <column datatype='integer' name='F1' ordinal='0' />
+            <column datatype='string' name='F2' ordinal='1' />
+            <column datatype='string' name='F3' ordinal='2' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[cnnhealth.txt]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;|&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;false&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='quote-char'>&quot;&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>F1</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[F1]</local-name>
+            <parent-name>[cnnhealth.txt]</parent-name>
+            <remote-alias>F1</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[cnnhealth.txt_F56F26C9EDE64E818B65C3FFD9F42646]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>F2</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[F2]</local-name>
+            <parent-name>[cnnhealth.txt]</parent-name>
+            <remote-alias>F2</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[cnnhealth.txt_F56F26C9EDE64E818B65C3FFD9F42646]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>F3</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[F3]</local-name>
+            <parent-name>[cnnhealth.txt]</parent-name>
+            <remote-alias>F3</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[cnnhealth.txt_F56F26C9EDE64E818B65C3FFD9F42646]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='cnnhealth.txt' datatype='table' name='[__tableau_internal_object_id__].[cnnhealth.txt_F56F26C9EDE64E818B65C3FFD9F42646]' role='measure' type='quantitative' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/Reshma/AppData/Local/Temp/TableauTemp/#TableauTemp_0t572tp1nk6wph1cscwes1kyulzq.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='11/24/2025 10:53:18 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>F1</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[F1]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>F1</remote-alias>
+              <ordinal>0</ordinal>
+              <family>cnnhealth.txt</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>4061</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[cnnhealth.txt_F56F26C9EDE64E818B65C3FFD9F42646]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>F2</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[F2]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>F2</remote-alias>
+              <ordinal>1</ordinal>
+              <family>cnnhealth.txt</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>4061</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[cnnhealth.txt_F56F26C9EDE64E818B65C3FFD9F42646]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>F3</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[F3]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>F3</remote-alias>
+              <ordinal>2</ordinal>
+              <family>cnnhealth.txt</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3701</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[cnnhealth.txt_F56F26C9EDE64E818B65C3FFD9F42646]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='cnnhealth.txt' id='cnnhealth.txt_F56F26C9EDE64E818B65C3FFD9F42646'>
+            <properties context=''>
+              <relation connection='textscan.1ahy56b1s5a1431e1n1fz1tmtwa8' name='cnnhealth.txt' table='[cnnhealth#txt]' type='table'>
+                <columns character-set='UTF-8' header='no' locale='en_US' separator='|'>
+                  <column datatype='integer' name='F1' ordinal='0' />
+                  <column datatype='string' name='F2' ordinal='1' />
+                  <column datatype='string' name='F3' ordinal='2' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='healthcare_dataset_with_notes' inline='true' name='federated.0qtz0mc11n772s1c0n8xu1it8odh' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='healthcare_dataset_with_notes' name='textscan.1vsgrbh1traq2o159o2h50fcewhd'>
+            <connection class='textscan' directory='C:/Users/Reshma/OneDrive/Desktop/Subhra Trainings/Healthcare_ANBI/Assignment6' filename='healthcare_dataset_with_notes.csv' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation name='Pivot' type='pivot'>
+          <columns>
+            <column datatype='string' name='Pivot Field Names' />
+            <column datatype='string' name='Pivot Field Values' />
+          </columns>
+          <tag name='Pivot Field Names'>
+            <value name='[Term10]' />
+            <value name='[Term1]' />
+            <value name='[Term2]' />
+            <value name='[Term3]' />
+            <value name='[Term4]' />
+            <value name='[Term5]' />
+            <value name='[Term6]' />
+            <value name='[Term7]' />
+            <value name='[Term8]' />
+            <value name='[Term9]' />
+          </tag>
+          <groups>
+            <group name='Pivot Field Values'>
+              <field name='[healthcare_dataset_with_notes.csv].[Term10]' />
+              <field name='[healthcare_dataset_with_notes.csv].[Term1]' />
+              <field name='[healthcare_dataset_with_notes.csv].[Term2]' />
+              <field name='[healthcare_dataset_with_notes.csv].[Term3]' />
+              <field name='[healthcare_dataset_with_notes.csv].[Term4]' />
+              <field name='[healthcare_dataset_with_notes.csv].[Term5]' />
+              <field name='[healthcare_dataset_with_notes.csv].[Term6]' />
+              <field name='[healthcare_dataset_with_notes.csv].[Term7]' />
+              <field name='[healthcare_dataset_with_notes.csv].[Term8]' />
+              <field name='[healthcare_dataset_with_notes.csv].[Term9]' />
+            </group>
+          </groups>
+          <relation connection='textscan.1vsgrbh1traq2o159o2h50fcewhd' name='healthcare_dataset_with_notes.csv' table='[healthcare_dataset_with_notes#csv]' type='table'>
+            <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+              <column datatype='string' name='PatientID' ordinal='0' />
+              <column datatype='string' name='Name' ordinal='1' />
+              <column datatype='string' name='Disease' ordinal='2' />
+              <column datatype='string' name='DoctorNotes' ordinal='3' />
+              <column datatype='date' name='VisitDate' ordinal='4' />
+              <column datatype='string' name='Term1' ordinal='5' />
+              <column datatype='string' name='Term2' ordinal='6' />
+              <column datatype='string' name='Term3' ordinal='7' />
+              <column datatype='string' name='Term4' ordinal='8' />
+              <column datatype='string' name='Term5' ordinal='9' />
+              <column datatype='string' name='Term6' ordinal='10' />
+              <column datatype='string' name='Term7' ordinal='11' />
+              <column datatype='string' name='Term8' ordinal='12' />
+              <column datatype='string' name='Term9' ordinal='13' />
+              <column datatype='string' name='Term10' ordinal='14' />
+            </columns>
+          </relation>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[healthcare_dataset_with_notes.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>PatientID</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[PatientID]</local-name>
+            <parent-name>[healthcare_dataset_with_notes.csv]</parent-name>
+            <remote-alias>PatientID</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[healthcare_dataset_with_notes.csv_4C53A928C898426D90CA13BB8E5FA63B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Name</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Name]</local-name>
+            <parent-name>[healthcare_dataset_with_notes.csv]</parent-name>
+            <remote-alias>Name</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[healthcare_dataset_with_notes.csv_4C53A928C898426D90CA13BB8E5FA63B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Disease</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Disease]</local-name>
+            <parent-name>[healthcare_dataset_with_notes.csv]</parent-name>
+            <remote-alias>Disease</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[healthcare_dataset_with_notes.csv_4C53A928C898426D90CA13BB8E5FA63B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>DoctorNotes</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[DoctorNotes]</local-name>
+            <parent-name>[healthcare_dataset_with_notes.csv]</parent-name>
+            <remote-alias>DoctorNotes</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[healthcare_dataset_with_notes.csv_4C53A928C898426D90CA13BB8E5FA63B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>VisitDate</remote-name>
+            <remote-type>133</remote-type>
+            <local-name>[VisitDate]</local-name>
+            <parent-name>[healthcare_dataset_with_notes.csv]</parent-name>
+            <remote-alias>VisitDate</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>date</local-type>
+            <aggregation>Year</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[healthcare_dataset_with_notes.csv_4C53A928C898426D90CA13BB8E5FA63B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Pivot Field Names</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Pivot Field Names]</local-name>
+            <parent-name>[Pivot]</parent-name>
+            <remote-alias>Pivot Field Names</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[healthcare_dataset_with_notes.csv_4C53A928C898426D90CA13BB8E5FA63B]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Pivot Field Values</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Pivot Field Values]</local-name>
+            <parent-name>[Pivot]</parent-name>
+            <remote-alias>Pivot Field Values</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[healthcare_dataset_with_notes.csv_4C53A928C898426D90CA13BB8E5FA63B]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Doctor Notes' datatype='string' name='[DoctorNotes]' role='dimension' type='nominal' />
+      <column caption='Patient ID' datatype='string' name='[PatientID]' role='dimension' type='nominal' />
+      <column caption='Terms' datatype='string' name='[Pivot Field Values]' role='dimension' type='nominal' />
+      <column caption='Visit Date' datatype='date' name='[VisitDate]' role='dimension' type='ordinal' />
+      <column caption='healthcare_dataset_with_notes.csv' datatype='table' name='[__tableau_internal_object_id__].[healthcare_dataset_with_notes.csv_4C53A928C898426D90CA13BB8E5FA63B]' role='measure' type='quantitative' />
+      <column-instance column='[Pivot Field Values]' derivation='None' name='[none:Pivot Field Values:nk]' pivot='key' type='nominal' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/Reshma/AppData/Local/Temp/TableauTemp/#TableauTemp_1nnvngw0q4iep517qiejr165qwrl.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='11/24/2025 10:57:23 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>PatientID</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[PatientID]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>PatientID</remote-alias>
+              <ordinal>0</ordinal>
+              <family>healthcare_dataset_with_notes.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>20</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[healthcare_dataset_with_notes.csv_4C53A928C898426D90CA13BB8E5FA63B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Name</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Name]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Name</remote-alias>
+              <ordinal>1</ordinal>
+              <family>healthcare_dataset_with_notes.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>20</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[healthcare_dataset_with_notes.csv_4C53A928C898426D90CA13BB8E5FA63B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Disease</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Disease]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Disease</remote-alias>
+              <ordinal>2</ordinal>
+              <family>healthcare_dataset_with_notes.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>20</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[healthcare_dataset_with_notes.csv_4C53A928C898426D90CA13BB8E5FA63B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>DoctorNotes</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[DoctorNotes]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>DoctorNotes</remote-alias>
+              <ordinal>3</ordinal>
+              <family>healthcare_dataset_with_notes.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>20</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[healthcare_dataset_with_notes.csv_4C53A928C898426D90CA13BB8E5FA63B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>VisitDate</remote-name>
+              <remote-type>133</remote-type>
+              <local-name>[VisitDate]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>VisitDate</remote-alias>
+              <ordinal>4</ordinal>
+              <family>healthcare_dataset_with_notes.csv</family>
+              <local-type>date</local-type>
+              <aggregation>Year</aggregation>
+              <approx-count>20</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[healthcare_dataset_with_notes.csv_4C53A928C898426D90CA13BB8E5FA63B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Pivot Field Names</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Pivot Field Names]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Pivot Field Names</remote-alias>
+              <ordinal>5</ordinal>
+              <family>Pivot</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>10</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='binary' />
+              <object-id>[healthcare_dataset_with_notes.csv_4C53A928C898426D90CA13BB8E5FA63B]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Pivot Field Values</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Pivot Field Values]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Pivot Field Values</remote-alias>
+              <ordinal>6</ordinal>
+              <family>Pivot</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>134</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='binary' />
+              <object-id>[healthcare_dataset_with_notes.csv_4C53A928C898426D90CA13BB8E5FA63B]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' rowDisplayCount='20' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:Pivot Field Values:nk]' type='palette'>
+            <map to='#499894'>
+              <bucket>&quot;Joint&quot;</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>&quot;and&quot;</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>&quot;confirmed&quot;</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>&quot;experiencing&quot;</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>&quot;observed&quot;</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>&quot;reduced&quot;</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>&quot;twice&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>%null%</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;body&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;disrupted&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;imaging&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;metformin&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;pressure&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;started&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;Recommend&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;adjust&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;chronic&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;enzymes&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;inhaler&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;mood&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;therapy&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;Antihistamines&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;cough&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;for&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;lifestyle&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;pain&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;saturation&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;weight&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;Fever&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;antibiotics&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;consistent&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;kidney&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;on&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;relaxant&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;ultrasound&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;MRI&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;Thyroid&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;adjustment&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;clinical&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;episodes&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;insulin&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;recommended&quot;</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>&quot;Mass&quot;</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>&quot;biopsy&quot;</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>&quot;diet&quot;</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>&quot;hydration&quot;</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>&quot;pollen&quot;</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>&quot;stable&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;Breathing&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;Mild&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;Rapid&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;a&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;dosage&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;in&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;stiffness&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;Persistent&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;based&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;decreasing&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;headaches&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;lung&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;side&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;Cognitive&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;Muscle&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;Recurring&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;advised&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;evaluation&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;ischemic&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;to&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;Liver&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;Patient&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;antiviral&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;counseling&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;function&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;scheduled&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;worry&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;Low&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;area&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;current&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;gain&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;peak&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;sensitivity&quot;</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>&quot;Lung&quot;</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>&quot;Physical&quot;</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>&quot;behavioral&quot;</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>&quot;detected&quot;</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>&quot;hormone&quot;</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>&quot;sleep&quot;</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>&quot;Blood&quot;</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>&quot;difficulty&quot;</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>&quot;if&quot;</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>&quot;medication&quot;</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>&quot;prescribed&quot;</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>&quot;start&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Antibiotics&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Continue&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Weakness&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;flow&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;levels&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;one&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;reported&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;Allergic&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;Reduced&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;confirmation&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;event&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;isolation&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;noted&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;treatment&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;abnormal&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;broad-spectrum&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;due&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;indicated&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;modifications&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;reaction&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;suggested&quot;</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>&quot;aspirin&quot;</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>&quot;cycles&quot;</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>&quot;glucose&quot;</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>&quot;low-sodium&quot;</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>&quot;persist&quot;</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>&quot;shows&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;Antidepressants&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;Reported&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;continued&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;follow-up&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;levothyroxine&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;oxygen&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;week&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;Chest&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;Monitor&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;aches&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;elevated&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;infection&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;readings&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;symptoms&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='healthcare_dataset_with_notes.csv' id='healthcare_dataset_with_notes.csv_4C53A928C898426D90CA13BB8E5FA63B'>
+            <properties context=''>
+              <relation name='Pivot' type='pivot'>
+                <columns>
+                  <column datatype='string' name='Pivot Field Names' />
+                  <column datatype='string' name='Pivot Field Values' />
+                </columns>
+                <tag name='Pivot Field Names'>
+                  <value name='[Term10]' />
+                  <value name='[Term1]' />
+                  <value name='[Term2]' />
+                  <value name='[Term3]' />
+                  <value name='[Term4]' />
+                  <value name='[Term5]' />
+                  <value name='[Term6]' />
+                  <value name='[Term7]' />
+                  <value name='[Term8]' />
+                  <value name='[Term9]' />
+                </tag>
+                <groups>
+                  <group name='Pivot Field Values'>
+                    <field name='[healthcare_dataset_with_notes.csv].[Term10]' />
+                    <field name='[healthcare_dataset_with_notes.csv].[Term1]' />
+                    <field name='[healthcare_dataset_with_notes.csv].[Term2]' />
+                    <field name='[healthcare_dataset_with_notes.csv].[Term3]' />
+                    <field name='[healthcare_dataset_with_notes.csv].[Term4]' />
+                    <field name='[healthcare_dataset_with_notes.csv].[Term5]' />
+                    <field name='[healthcare_dataset_with_notes.csv].[Term6]' />
+                    <field name='[healthcare_dataset_with_notes.csv].[Term7]' />
+                    <field name='[healthcare_dataset_with_notes.csv].[Term8]' />
+                    <field name='[healthcare_dataset_with_notes.csv].[Term9]' />
+                  </group>
+                </groups>
+                <relation connection='textscan.1vsgrbh1traq2o159o2h50fcewhd' name='healthcare_dataset_with_notes.csv' table='[healthcare_dataset_with_notes#csv]' type='table'>
+                  <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+                    <column datatype='string' name='PatientID' ordinal='0' />
+                    <column datatype='string' name='Name' ordinal='1' />
+                    <column datatype='string' name='Disease' ordinal='2' />
+                    <column datatype='string' name='DoctorNotes' ordinal='3' />
+                    <column datatype='date' name='VisitDate' ordinal='4' />
+                    <column datatype='string' name='Term1' ordinal='5' />
+                    <column datatype='string' name='Term2' ordinal='6' />
+                    <column datatype='string' name='Term3' ordinal='7' />
+                    <column datatype='string' name='Term4' ordinal='8' />
+                    <column datatype='string' name='Term5' ordinal='9' />
+                    <column datatype='string' name='Term6' ordinal='10' />
+                    <column datatype='string' name='Term7' ordinal='11' />
+                    <column datatype='string' name='Term8' ordinal='12' />
+                    <column datatype='string' name='Term9' ordinal='13' />
+                    <column datatype='string' name='Term10' ordinal='14' />
+                  </columns>
+                </relation>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='Doctor_notes (2)' inline='true' name='federated.0kry4u21pj0cjm1435ki60wvzij2' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='Doctor_notes' name='textscan.0qwmxjw03zmzbo1g2m8d003pszmh'>
+            <connection class='textscan' directory='C:/Users/Reshma/OneDrive/Desktop/Subhra Trainings/Healthcare_ANBI/Assignment6' filename='Doctor_notes.txt' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.0qwmxjw03zmzbo1g2m8d003pszmh' name='Doctor_notes.txt' table='[Doctor_notes#txt]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='integer' name='id' ordinal='0' />
+            <column datatype='string' name='doctor_note' ordinal='1' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[Doctor_notes.txt]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>id</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[id]</local-name>
+            <parent-name>[Doctor_notes.txt]</parent-name>
+            <remote-alias>id</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Doctor_notes.txt_3187EEE54C51482DBCEAC21C0113D915]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>doctor_note</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[doctor_note]</local-name>
+            <parent-name>[Doctor_notes.txt]</parent-name>
+            <remote-alias>doctor_note</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[Doctor_notes.txt_3187EEE54C51482DBCEAC21C0113D915]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Doctor_notes.txt' datatype='table' name='[__tableau_internal_object_id__].[Doctor_notes.txt_3187EEE54C51482DBCEAC21C0113D915]' role='measure' type='quantitative' />
+      <column caption='Doctor Note' datatype='string' name='[doctor_note]' role='dimension' type='nominal' />
+      <column caption='Id' datatype='integer' name='[id]' role='dimension' type='ordinal' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/Reshma/AppData/Local/Temp/TableauTemp/#TableauTemp_07guoj40oa9b221a1mqq81yeqgk9.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='11/24/2025 10:57:58 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>id</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[id]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>id</remote-alias>
+              <ordinal>0</ordinal>
+              <family>Doctor_notes.txt</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>50</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Doctor_notes.txt_3187EEE54C51482DBCEAC21C0113D915]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>doctor_note</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[doctor_note]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>doctor_note</remote-alias>
+              <ordinal>1</ordinal>
+              <family>Doctor_notes.txt</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>50</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[Doctor_notes.txt_3187EEE54C51482DBCEAC21C0113D915]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='Doctor_notes.txt' id='Doctor_notes.txt_3187EEE54C51482DBCEAC21C0113D915'>
+            <properties context=''>
+              <relation connection='textscan.0qwmxjw03zmzbo1g2m8d003pszmh' name='Doctor_notes.txt' table='[Doctor_notes#txt]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+                  <column datatype='integer' name='id' ordinal='0' />
+                  <column datatype='string' name='doctor_note' ordinal='1' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='Doctor_notes' inline='true' name='federated.02hwejy0xf804y1ebw1tj1oxa6a6' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='Doctor_notes' name='textscan.02na0nt0ntk2j014urbsi0x34vy3'>
+            <connection class='textscan' directory='C:/Users/Reshma/OneDrive/Desktop/Subhra Trainings/Healthcare_ANBI/Assignment6' filename='Doctor_notes.txt' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.02na0nt0ntk2j014urbsi0x34vy3' name='Doctor_notes.txt' table='[Doctor_notes#txt]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+            <column datatype='integer' name='id' ordinal='0' />
+            <column datatype='string' name='doctor_note' ordinal='1' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[Doctor_notes.txt]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>id</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[id]</local-name>
+            <parent-name>[Doctor_notes.txt]</parent-name>
+            <remote-alias>id</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[Doctor_notes.txt_3D84C9705D89484EB4B440B831EE99B8]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>doctor_note</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[doctor_note]</local-name>
+            <parent-name>[Doctor_notes.txt]</parent-name>
+            <remote-alias>doctor_note</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='LEN_RUS' />
+            <object-id>[Doctor_notes.txt_3D84C9705D89484EB4B440B831EE99B8]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Doctor_notes.txt' datatype='table' name='[__tableau_internal_object_id__].[Doctor_notes.txt_3D84C9705D89484EB4B440B831EE99B8]' role='measure' type='quantitative' />
+      <column caption='Doctor Note - Split 1 - Split 1' datatype='string' name='[doctor_note - Split 1 - Split 1]' role='dimension' type='nominal' user:SplitFieldIndex='3' user:SplitFieldOrigin='[federated.02hwejy0xf804y1ebw1tj1oxa6a6].[doctor_note - Split 1]'>
+        <calculation class='tableau' formula='TRIM( SPLIT( [doctor_note - Split 1], &quot; &quot;, 1 ) )' />
+      </column>
+      <column caption='Doctor Note - Split 1 - Split 2' datatype='string' name='[doctor_note - Split 1 - Split 2]' role='dimension' type='nominal' user:SplitFieldIndex='4' user:SplitFieldOrigin='[federated.02hwejy0xf804y1ebw1tj1oxa6a6].[doctor_note - Split 1]'>
+        <calculation class='tableau' formula='TRIM( SPLIT( [doctor_note - Split 1], &quot; &quot;, 2 ) )' />
+      </column>
+      <column caption='Doctor Note - Split 1 - Split 3' datatype='string' name='[doctor_note - Split 1 - Split 3]' role='dimension' type='nominal' user:SplitFieldIndex='5' user:SplitFieldOrigin='[federated.02hwejy0xf804y1ebw1tj1oxa6a6].[doctor_note - Split 1]'>
+        <calculation class='tableau' formula='TRIM( SPLIT( [doctor_note - Split 1], &quot; &quot;, 3 ) )' />
+      </column>
+      <column caption='Doctor Note - Split 1' datatype='string' name='[doctor_note - Split 1]' role='dimension' type='nominal' user:SplitFieldIndex='1' user:SplitFieldOrigin='[federated.02hwejy0xf804y1ebw1tj1oxa6a6].[doctor_note]'>
+        <calculation class='tableau' formula='TRIM( SPLIT( [doctor_note], &quot;.&quot;, 1 ) )' />
+      </column>
+      <column caption='Doctor Note - Split 2' datatype='string' name='[doctor_note - Split 2]' role='dimension' type='nominal' user:SplitFieldIndex='2' user:SplitFieldOrigin='[federated.02hwejy0xf804y1ebw1tj1oxa6a6].[doctor_note]'>
+        <calculation class='tableau' formula='TRIM( SPLIT( [doctor_note], &quot;.&quot;, 2 ) )' />
+      </column>
+      <column caption='Doctor Note' datatype='string' name='[doctor_note]' role='dimension' type='nominal' />
+      <column caption='Id' datatype='integer' name='[id]' role='dimension' type='ordinal' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/Reshma/AppData/Local/Temp/TableauTemp/#TableauTemp_13mgxty1ngd8ir19efsk3121n74g.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='11/24/2025 11:02:49 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>id</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[id]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>id</remote-alias>
+              <ordinal>0</ordinal>
+              <family>Doctor_notes.txt</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>50</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[Doctor_notes.txt_3D84C9705D89484EB4B440B831EE99B8]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>doctor_note</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[doctor_note]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>doctor_note</remote-alias>
+              <ordinal>1</ordinal>
+              <family>Doctor_notes.txt</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>50</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='LEN_RUS' />
+              <object-id>[Doctor_notes.txt_3D84C9705D89484EB4B440B831EE99B8]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='Doctor_notes.txt' id='Doctor_notes.txt_3D84C9705D89484EB4B440B831EE99B8'>
+            <properties context=''>
+              <relation connection='textscan.02na0nt0ntk2j014urbsi0x34vy3' name='Doctor_notes.txt' table='[Doctor_notes#txt]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='en_US' separator=','>
+                  <column datatype='integer' name='id' ordinal='0' />
+                  <column datatype='string' name='doctor_note' ordinal='1' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+    <datasource caption='doctor_notes' inline='true' name='federated.05ujvaz0rrs3dk1clpjvp1wwbfxl' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='doctor_notes' name='textscan.1qn15480z8t9me0zkyq3a16vj0pt'>
+            <connection class='textscan' directory='C:/Users/Reshma/OneDrive/Desktop/Subhra Trainings/Healthcare_ANBI/Assignment6' filename='doctor_notes.txt' password='' server='' />
+          </named-connection>
+        </named-connections>
+        <relation name='Pivot' type='pivot'>
+          <columns>
+            <column datatype='string' name='Pivot Field Names' />
+            <column datatype='string' name='Pivot Field Values' />
+          </columns>
+          <tag name='Pivot Field Names'>
+            <value name='[Denies]' />
+            <value name='[Patient]' />
+            <value name='[And]' />
+            <value name='[Cough]' />
+            <value name='[Days.]' />
+            <value name='[Fever.]' />
+            <value name='[For]' />
+            <value name='[Mild]' />
+            <value name='[Reports]' />
+            <value name='[Sore]' />
+            <value name='[Three]' />
+            <value name='[Throat]' />
+          </tag>
+          <groups>
+            <group name='Pivot Field Values'>
+              <field name='[doctor_notes.txt].[Denies]' />
+              <field name='[doctor_notes.txt].[Patient]' />
+              <field name='[doctor_notes.txt].[and]' />
+              <field name='[doctor_notes.txt].[cough]' />
+              <field name='[doctor_notes.txt].[days.]' />
+              <field name='[doctor_notes.txt].[fever.]' />
+              <field name='[doctor_notes.txt].[for]' />
+              <field name='[doctor_notes.txt].[mild]' />
+              <field name='[doctor_notes.txt].[reports]' />
+              <field name='[doctor_notes.txt].[sore]' />
+              <field name='[doctor_notes.txt].[three]' />
+              <field name='[doctor_notes.txt].[throat]' />
+            </group>
+          </groups>
+          <relation connection='textscan.1qn15480z8t9me0zkyq3a16vj0pt' name='doctor_notes.txt' table='[doctor_notes#txt]' type='table'>
+            <columns character-set='UTF-8' header='yes' locale='en_US' separator=' '>
+              <column datatype='string' name='Patient' ordinal='0' />
+              <column datatype='string' name='reports' ordinal='1' />
+              <column datatype='string' name='mild' ordinal='2' />
+              <column datatype='string' name='cough' ordinal='3' />
+              <column datatype='string' name='and' ordinal='4' />
+              <column datatype='string' name='sore' ordinal='5' />
+              <column datatype='string' name='throat' ordinal='6' />
+              <column datatype='string' name='for' ordinal='7' />
+              <column datatype='string' name='three' ordinal='8' />
+              <column datatype='string' name='days.' ordinal='9' />
+              <column datatype='string' name='Denies' ordinal='10' />
+              <column datatype='string' name='fever.' ordinal='11' />
+            </columns>
+          </relation>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[doctor_notes.txt]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='field-delimiter'>&quot; &quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;en_US&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Pivot Field Names</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Pivot Field Names]</local-name>
+            <parent-name>[Pivot]</parent-name>
+            <remote-alias>Pivot Field Names</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[doctor_notes.txt_64130BDFE9414003924BD4CA3F1D7BA8]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Pivot Field Values</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Pivot Field Values]</local-name>
+            <parent-name>[Pivot]</parent-name>
+            <remote-alias>Pivot Field Values</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[doctor_notes.txt_64130BDFE9414003924BD4CA3F1D7BA8]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Terms_Text' datatype='string' name='[Pivot Field Values]' role='dimension' type='nominal' />
+      <column caption='doctor_notes.txt' datatype='table' name='[__tableau_internal_object_id__].[doctor_notes.txt_64130BDFE9414003924BD4CA3F1D7BA8]' role='measure' type='quantitative' />
+      <column-instance column='[Pivot Field Values]' derivation='None' name='[none:Pivot Field Values:nk]' pivot='key' type='nominal' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='C:/Users/Reshma/AppData/Local/Temp/TableauTemp/#TableauTemp_009vew70ym0yje12ixn7m0yrd8io.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='11/24/2025 11:06:54 PM' username='tableau_internal_user'>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>Pivot Field Names</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Pivot Field Names]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Pivot Field Names</remote-alias>
+              <ordinal>0</ordinal>
+              <family>Pivot</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>12</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='binary' />
+              <object-id>[doctor_notes.txt_64130BDFE9414003924BD4CA3F1D7BA8]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Pivot Field Values</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Pivot Field Values]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Pivot Field Values</remote-alias>
+              <ordinal>1</ordinal>
+              <family>Pivot</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>301</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='binary' />
+              <object-id>[doctor_notes.txt_64130BDFE9414003924BD4CA3F1D7BA8]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:Pivot Field Values:nk]' type='palette'>
+            <map to='#499894'>
+              <bucket>&quot;Blood&quot;</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>&quot;DVT.&quot;</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>&quot;Rapid&quot;</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>&quot;Spirometry&quot;</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>&quot;after&quot;</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>&quot;cough&quot;</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>&quot;feet.&quot;</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>&quot;healing&quot;</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>&quot;inhibitor.&quot;</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>&quot;meals.&quot;</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>&quot;noted.&quot;</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>&quot;patient&quot;</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>&quot;runny&quot;</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>&quot;throat&quot;</bucket>
+            </map>
+            <map to='#499894'>
+              <bucket>&quot;week.&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>%null%</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;Urinalysis&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;arthritis.&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;cholesterol&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;diarrhea.&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;exertion.&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;further&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;improving&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;levels.&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;nausea&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;otitis&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;presents&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;reports&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;shows&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;suspected.&quot;</bucket>
+            </map>
+            <map to='#4e79a7'>
+              <bucket>&quot;x-ray&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;No&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;adjustment.&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;awkwardly.&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;compliance.&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;disease.&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;eyes.&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;hand.&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;incision&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;long&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;pain&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;proton&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;rheumatoid&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;site&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;swelling.&quot;</bucket>
+            </map>
+            <map to='#59a14f'>
+              <bucket>&quot;visit&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;COVID&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;Screening&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;anemia.&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;breathing&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;elevated&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;fluids&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;history&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;itchy&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;mental&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;of&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;physiotherapy.&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;recommended.&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;standing.&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;tingling&quot;</bucket>
+            </map>
+            <map to='#79706e'>
+              <bucket>&quot;well,&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;Cough&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;Insomnia&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;Patient&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;Thyroid&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;allergic&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;blurred&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;ear&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;fever&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;health&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;media.&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;notes&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;rash&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;same&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;sputum&quot;</bucket>
+            </map>
+            <map to='#86bcb6'>
+              <bucket>&quot;weekly.&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;Comprehensive&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;advice&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;back&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;dizziness&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;fasciitis.&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;has&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;infection&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;loss.&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;no&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;pain.&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;provided.&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;right&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;sleep&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;syndrome.&quot;</bucket>
+            </map>
+            <map to='#8cd17d'>
+              <bucket>&quot;vomiting&quot;</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>&quot;Diabetes-related&quot;</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>&quot;IBS.&quot;</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>&quot;Prescribed&quot;</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>&quot;Rehydration&quot;</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>&quot;Ultrasound&quot;</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>&quot;arms&quot;</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>&quot;chest&quot;</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>&quot;exercise&quot;</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>&quot;from&quot;</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>&quot;left&quot;</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>&quot;month.&quot;</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>&quot;orthostatic&quot;</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>&quot;shortness&quot;</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>&quot;supplementation.&quot;</bucket>
+            </map>
+            <map to='#9d7660'>
+              <bucket>&quot;worse&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;3&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;Lifestyle&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;Nebulizer&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;Reports&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;asthma&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;chronic&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;diet&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;experiencing&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;gastritis.&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;improving,&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;out&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;pressure&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;signs&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;swallowing.&quot;</bucket>
+            </map>
+            <map to='#a0cbe8'>
+              <bucket>&quot;urination.&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;Dermatology&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;ER&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;Lab&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;Post-fracture&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;anxiety&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;check:&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;for&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;hypertension&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;modification&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;ordered&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;referral.&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;services.&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;strain.&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;twice&quot;</bucket>
+            </map>
+            <map to='#b07aa1'>
+              <bucket>&quot;with&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;Advised&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;Pulmonary&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;Sleep&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;bloating.&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;congestion&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;dose.&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;fatigue.&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;headache.&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;infection.&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;low&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;non-compliance.&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;palpitations&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;rule&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;test&quot;</bucket>
+            </map>
+            <map to='#b6992d'>
+              <bucket>&quot;walking.&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;Elevated&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;Follow-up&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;Holter&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;Recovering&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;Started&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;ankle&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;burning&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;current&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;joints,&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;migraine&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;on&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;plantar&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;seasonal&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;to&quot;</bucket>
+            </map>
+            <map to='#bab0ac'>
+              <bucket>&quot;wheezing.&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;Home&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;antacid.&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;but&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;days&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;energy.&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;follow-up.&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;kidney&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;mild&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;one&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;pneumonia.&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;reduced,&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;sensations&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;stiffness&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;trauma.&quot;</bucket>
+            </map>
+            <map to='#d37295'>
+              <bucket>&quot;when&quot;</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>&quot;Chest&quot;</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>&quot;Post-operative&quot;</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>&quot;Referred&quot;</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>&quot;apnea.&quot;</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>&quot;diabetes&quot;</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>&quot;evaluation.&quot;</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>&quot;frequent&quot;</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>&quot;hypotension.&quot;</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>&quot;last&quot;</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>&quot;monitoring.&quot;</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>&quot;ordered.&quot;</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>&quot;sharp&quot;</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>&quot;study&quot;</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>&quot;two&quot;</bucket>
+            </map>
+            <map to='#d4a6c8'>
+              <bucket>&quot;work&quot;</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>&quot;Child&quot;</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>&quot;Diabetic&quot;</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>&quot;Reinforced&quot;</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>&quot;Suspected&quot;</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>&quot;around&quot;</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>&quot;exercises&quot;</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>&quot;function&quot;</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>&quot;improved,&quot;</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>&quot;levels&quot;</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>&quot;morning.&quot;</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>&quot;osteoarthritis.&quot;</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>&quot;prescribed.&quot;</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>&quot;shoulder&quot;</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>&quot;unexplained&quot;</bucket>
+            </map>
+            <map to='#d7b5a6'>
+              <bucket>&quot;worsening&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;ECG&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Fever&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;Scheduled&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;allergies&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;body&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;cough.&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;heartburn.&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;intermittent&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;medication&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;numbness&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;persistent&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;reaction.&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;stable&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;tightness&quot;</bucket>
+            </map>
+            <map to='#e15759'>
+              <bucket>&quot;weeks.&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;advised.&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;blood&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;continue&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;during&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;feeling&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;headaches&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;inhaler&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;lower&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;nose&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;panel&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;pump&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;running.&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;sleeping&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;therapy.&quot;</bucket>
+            </map>
+            <map to='#f1ce63'>
+              <bucket>&quot;warm&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Complains&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Experiencing&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Swelling&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Viral&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;abdominal&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;asthma.&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;difficulty.&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;given.&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;improving.&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;ligament&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;neuropathy&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;over&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;production.&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;rest.&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;sinus&quot;</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>&quot;Antihistamine&quot;</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>&quot;Ophthalmology&quot;</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>&quot;Possible&quot;</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>&quot;Sent&quot;</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>&quot;carpal&quot;</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>&quot;depressed&quot;</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>&quot;episodes.&quot;</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>&quot;foot&quot;</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>&quot;hygiene&quot;</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>&quot;knee&quot;</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>&quot;mobility&quot;</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>&quot;referral&quot;</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>&quot;strain&quot;</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>&quot;tunnel&quot;</bucket>
+            </map>
+            <map to='#fabfd2'>
+              <bucket>&quot;while&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;Education&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;Hemoglobin&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;and&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;breath&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;counseling&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;flu&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;irritability.&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;medications.&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;occasionally.&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;persists&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;recommended&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;screen&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;stable.&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;time.&quot;</bucket>
+            </map>
+            <map to='#ff9d9a'>
+              <bucket>&quot;weight&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;Eye&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;Likely&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;Pain&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;Sinusitis&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;aches.&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;at&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;complains&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;discomfort&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;glucose&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;in&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;night.&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;prophylactic&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;results&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;swelling&quot;</bucket>
+            </map>
+            <map to='#ffbe7d'>
+              <bucket>&quot;vision&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;United States&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='doctor_notes.txt' id='doctor_notes.txt_64130BDFE9414003924BD4CA3F1D7BA8'>
+            <properties context=''>
+              <relation name='Pivot' type='pivot'>
+                <columns>
+                  <column datatype='string' name='Pivot Field Names' />
+                  <column datatype='string' name='Pivot Field Values' />
+                </columns>
+                <tag name='Pivot Field Names'>
+                  <value name='[Denies]' />
+                  <value name='[Patient]' />
+                  <value name='[And]' />
+                  <value name='[Cough]' />
+                  <value name='[Days.]' />
+                  <value name='[Fever.]' />
+                  <value name='[For]' />
+                  <value name='[Mild]' />
+                  <value name='[Reports]' />
+                  <value name='[Sore]' />
+                  <value name='[Three]' />
+                  <value name='[Throat]' />
+                </tag>
+                <groups>
+                  <group name='Pivot Field Values'>
+                    <field name='[doctor_notes.txt].[Denies]' />
+                    <field name='[doctor_notes.txt].[Patient]' />
+                    <field name='[doctor_notes.txt].[and]' />
+                    <field name='[doctor_notes.txt].[cough]' />
+                    <field name='[doctor_notes.txt].[days.]' />
+                    <field name='[doctor_notes.txt].[fever.]' />
+                    <field name='[doctor_notes.txt].[for]' />
+                    <field name='[doctor_notes.txt].[mild]' />
+                    <field name='[doctor_notes.txt].[reports]' />
+                    <field name='[doctor_notes.txt].[sore]' />
+                    <field name='[doctor_notes.txt].[three]' />
+                    <field name='[doctor_notes.txt].[throat]' />
+                  </group>
+                </groups>
+                <relation connection='textscan.1qn15480z8t9me0zkyq3a16vj0pt' name='doctor_notes.txt' table='[doctor_notes#txt]' type='table'>
+                  <columns character-set='UTF-8' header='yes' locale='en_US' separator=' '>
+                    <column datatype='string' name='Patient' ordinal='0' />
+                    <column datatype='string' name='reports' ordinal='1' />
+                    <column datatype='string' name='mild' ordinal='2' />
+                    <column datatype='string' name='cough' ordinal='3' />
+                    <column datatype='string' name='and' ordinal='4' />
+                    <column datatype='string' name='sore' ordinal='5' />
+                    <column datatype='string' name='throat' ordinal='6' />
+                    <column datatype='string' name='for' ordinal='7' />
+                    <column datatype='string' name='three' ordinal='8' />
+                    <column datatype='string' name='days.' ordinal='9' />
+                    <column datatype='string' name='Denies' ordinal='10' />
+                    <column datatype='string' name='fever.' ordinal='11' />
+                  </columns>
+                </relation>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <worksheets>
+    <worksheet name='WordCloud'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='healthcare_dataset_with_notes' name='federated.0qtz0mc11n772s1c0n8xu1it8odh' />
+          </datasources>
+          <datasource-dependencies datasource='federated.0qtz0mc11n772s1c0n8xu1it8odh'>
+            <column caption='Terms' datatype='string' name='[Pivot Field Values]' role='dimension' type='nominal' />
+            <column-instance column='[Pivot Field Values]' derivation='Count' name='[cnt:Pivot Field Values:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Pivot Field Values]' derivation='None' name='[none:Pivot Field Values:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.0qtz0mc11n772s1c0n8xu1it8odh].[none:Pivot Field Values:nk]'>
+            <groupfilter function='except' user:ui-domain='database' user:ui-enumeration='exclusive' user:ui-manual-selection='true' user:ui-manual-selection-all-when-empty='false' user:ui-marker='enumerate'>
+              <groupfilter function='level-members' level='[none:Pivot Field Values:nk]' />
+              <groupfilter function='union'>
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;a&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;about&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;above&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;after&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;again&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;against&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;all&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;am&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;an&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;and&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;any&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;are&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;aren&apos;t&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;as&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;at&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;be&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;because&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;been&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;before&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;being&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;below&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;between&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;both&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;but&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;by&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;can&apos;t&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;cannot&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;could&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;couldn&apos;t&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;did&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;didn&apos;t&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;do&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;does&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;doesn&apos;t&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;doing&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;don&apos;t&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;down&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;during&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;each&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;few&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;for&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;from&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;further&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;had&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;hadn&apos;t&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;has&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;hasn&apos;t&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;have&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;haven&apos;t&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;having&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;he&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;he&apos;d&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;he&apos;ll&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;he&apos;s&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;her&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;here&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;here&apos;s&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;hers&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;herself&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;him&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;himself&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;his&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;how&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;how&apos;s&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;i&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;i&apos;d&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;i&apos;ll&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;i&apos;m&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;i&apos;ve&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;if&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;in&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;into&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;is&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;isn&apos;t&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;it&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;it&apos;s&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;its&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;itself&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;let&apos;s&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;me&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;more&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;most&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;mustn&apos;t&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;my&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;myself&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;no&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;nor&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;not&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;of&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;off&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;on&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;once&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;only&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;or&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;other&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;ought&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;our&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;ours&#9;ourselves&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;out&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;over&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;own&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;same&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;shan&apos;t&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;she&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;she&apos;d&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;she&apos;ll&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;she&apos;s&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;should&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;shouldn&apos;t&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;so&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;some&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;such&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;than&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;that&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;that&apos;s&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;the&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;their&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;theirs&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;them&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;themselves&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;then&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;there&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;there&apos;s&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;these&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;they&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;they&apos;d&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;they&apos;ll&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;they&apos;re&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;they&apos;ve&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;this&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;those&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;through&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;to&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;too&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;under&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;until&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;up&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;very&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;was&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;wasn&apos;t&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;we&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;we&apos;d&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;we&apos;ll&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;we&apos;re&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;we&apos;ve&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;were&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;weren&apos;t&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;what&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;what&apos;s&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;when&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;when&apos;s&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;where&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;where&apos;s&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;which&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;while&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;who&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;who&apos;s&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;whom&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;why&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;why&apos;s&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;with&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;won&apos;t&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;would&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;wouldn&apos;t&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;you&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;you&apos;d&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;you&apos;ll&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;you&apos;re&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;you&apos;ve&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;your&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;yours&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;yourself&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;yourselves&quot;' />
+              </groupfilter>
+            </groupfilter>
+          </filter>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.0qtz0mc11n772s1c0n8xu1it8odh].[none:Pivot Field Values:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.0qtz0mc11n772s1c0n8xu1it8odh].[cnt:Pivot Field Values:qk]' shelf='rows' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.0qtz0mc11n772s1c0n8xu1it8odh].[none:Pivot Field Values:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+          </pane>
+        </panes>
+        <rows>[federated.0qtz0mc11n772s1c0n8xu1it8odh].[none:Pivot Field Values:nk]</rows>
+        <cols>[federated.0qtz0mc11n772s1c0n8xu1it8odh].[cnt:Pivot Field Values:qk]</cols>
+      </table>
+      <simple-id uuid='{84A009EA-E488-4402-847E-20F1DD506AAE}' />
+    </worksheet>
+    <worksheet name='WordCloudText'>
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='doctor_notes' name='federated.05ujvaz0rrs3dk1clpjvp1wwbfxl' />
+          </datasources>
+          <datasource-dependencies datasource='federated.05ujvaz0rrs3dk1clpjvp1wwbfxl'>
+            <column caption='Terms_Text' datatype='string' name='[Pivot Field Values]' role='dimension' type='nominal' />
+            <column-instance column='[__tableau_internal_object_id__].[doctor_notes.txt_64130BDFE9414003924BD4CA3F1D7BA8]' derivation='Count' name='[__tableau_internal_object_id__].[cnt:doctor_notes.txt_64130BDFE9414003924BD4CA3F1D7BA8:qk]' pivot='key' type='quantitative' />
+            <column caption='doctor_notes.txt' datatype='table' name='[__tableau_internal_object_id__].[doctor_notes.txt_64130BDFE9414003924BD4CA3F1D7BA8]' role='measure' type='quantitative' />
+            <column-instance column='[Pivot Field Values]' derivation='None' name='[none:Pivot Field Values:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <filter class='categorical' column='[federated.05ujvaz0rrs3dk1clpjvp1wwbfxl].[none:Pivot Field Values:nk]'>
+            <groupfilter function='except' user:ui-domain='database' user:ui-enumeration='exclusive' user:ui-marker='enumerate'>
+              <groupfilter function='level-members' level='[none:Pivot Field Values:nk]' />
+              <groupfilter function='union'>
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='%null%' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;a&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;about&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;above&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;after&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;again&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;against&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;all&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;am&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;an&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;and&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;any&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;are&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;aren&apos;t&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;as&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;at&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;be&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;because&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;been&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;before&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;being&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;below&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;between&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;both&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;but&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;by&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;can&apos;t&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;cannot&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;could&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;couldn&apos;t&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;did&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;didn&apos;t&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;do&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;does&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;doesn&apos;t&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;doing&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;don&apos;t&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;down&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;during&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;each&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;few&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;for&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;from&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;further&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;had&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;hadn&apos;t&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;has&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;hasn&apos;t&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;have&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;haven&apos;t&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;having&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;he&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;he&apos;d&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;he&apos;ll&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;he&apos;s&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;her&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;here&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;here&apos;s&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;hers&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;herself&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;him&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;himself&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;his&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;how&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;how&apos;s&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;i&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;i&apos;d&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;i&apos;ll&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;i&apos;m&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;i&apos;ve&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;if&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;in&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;into&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;is&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;isn&apos;t&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;it&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;it&apos;s&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;its&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;itself&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;let&apos;s&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;me&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;more&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;most&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;mustn&apos;t&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;my&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;myself&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;no&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;nor&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;not&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;of&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;off&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;on&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;once&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;only&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;or&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;other&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;ought&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;our&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;ours&#9;ourselves&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;out&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;over&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;own&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;same&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;shan&apos;t&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;she&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;she&apos;d&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;she&apos;ll&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;she&apos;s&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;should&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;shouldn&apos;t&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;so&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;some&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;such&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;than&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;that&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;that&apos;s&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;the&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;their&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;theirs&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;them&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;themselves&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;then&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;there&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;there&apos;s&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;these&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;they&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;they&apos;d&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;they&apos;ll&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;they&apos;re&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;they&apos;ve&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;this&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;those&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;through&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;to&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;too&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;under&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;until&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;up&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;very&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;was&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;wasn&apos;t&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;we&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;we&apos;d&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;we&apos;ll&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;we&apos;re&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;we&apos;ve&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;were&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;weren&apos;t&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;what&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;what&apos;s&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;when&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;when&apos;s&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;where&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;where&apos;s&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;which&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;while&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;who&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;who&apos;s&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;whom&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;why&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;why&apos;s&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;with&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;won&apos;t&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;would&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;wouldn&apos;t&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;you&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;you&apos;d&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;you&apos;ll&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;you&apos;re&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;you&apos;ve&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;your&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;yours&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;yourself&quot;' />
+                <groupfilter function='member' level='[none:Pivot Field Values:nk]' member='&quot;yourselves&quot;' />
+              </groupfilter>
+            </groupfilter>
+          </filter>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.05ujvaz0rrs3dk1clpjvp1wwbfxl].[none:Pivot Field Values:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.05ujvaz0rrs3dk1clpjvp1wwbfxl].[__tableau_internal_object_id__].[cnt:doctor_notes.txt_64130BDFE9414003924BD4CA3F1D7BA8:qk]' shelf='rows' />
+          </shelf-sorts>
+          <slices>
+            <column>[federated.05ujvaz0rrs3dk1clpjvp1wwbfxl].[none:Pivot Field Values:nk]</column>
+          </slices>
+          <aggregation value='true' />
+        </view>
+        <style />
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+          </pane>
+        </panes>
+        <rows>[federated.05ujvaz0rrs3dk1clpjvp1wwbfxl].[none:Pivot Field Values:nk]</rows>
+        <cols>[federated.05ujvaz0rrs3dk1clpjvp1wwbfxl].[__tableau_internal_object_id__].[cnt:doctor_notes.txt_64130BDFE9414003924BD4CA3F1D7BA8:qk]</cols>
+      </table>
+      <simple-id uuid='{1B242CE2-248F-4EBD-8574-81A295F36FC8}' />
+    </worksheet>
+  </worksheets>
+  <windows saved-dpi-scale-factor='1.25' source-height='141'>
+    <window class='worksheet' name='WordCloud'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='right'>
+          <strip size='160'>
+            <card mode='typeinlist' param='[federated.0qtz0mc11n772s1c0n8xu1it8odh].[none:Pivot Field Values:nk]' type='filter' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{3D4A19ED-FB3C-4B4D-BC3F-9FE60F4B4C57}' />
+    </window>
+    <window class='worksheet' maximized='true' name='WordCloudText'>
+      <cards>
+        <edge name='left'>
+          <strip size='160'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='2147483647'>
+            <card type='columns' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='rows' />
+          </strip>
+          <strip size='2147483647'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <highlight>
+          <color-one-way>
+            <field>[federated.02hwejy0xf804y1ebw1tj1oxa6a6].[none:doctor_note:nk]</field>
+            <field>[federated.05ujvaz0rrs3dk1clpjvp1wwbfxl].[:Measure Names]</field>
+            <field>[federated.05ujvaz0rrs3dk1clpjvp1wwbfxl].[none:Pivot Field Values:nk]</field>
+            <field>[federated.1xznqz90e2idol16jgzib04eq03o].[none:F3:nk]</field>
+          </color-one-way>
+        </highlight>
+      </viewpoint>
+      <simple-id uuid='{0C8AB443-EBE5-4D4E-B3A0-607C747AA4A3}' />
+    </window>
+  </windows>
+  <thumbnails>
+    <thumbnail height='192' name='WordCloud' width='192'>
+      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
+    </thumbnail>
+    <thumbnail height='192' name='WordCloudText' width='192'>
+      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
+      bhBFIf8fCNXPcQW2c4sAAAAASUVORK5CYII=
+    </thumbnail>
+  </thumbnails>
+</workbook>

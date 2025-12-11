@@ -1,0 +1,215 @@
+---
+title: "R Notebook for Assignment5"
+output: html_notebook
+---
+
+Install tidyverse for using graphs
+```{r}
+install.packages("tidyverse")
+```
+
+
+Calling libraries
+```{r}
+library(tidyverse)
+library(dplyr)
+```
+
+
+```{r}
+# Set working directory (optional, replace path accordingly)
+setwd("C:/Users/Reshma/OneDrive/Desktop/Subhra Trainings/Healthcare_ANBI/Assignment5/")
+```
+
+
+```{r}
+df <- read_csv("COVID-19_Reported_Patient_Impact_and_Hospital_Capacity_by_State_Timeseries_20251116.csv")
+print(head(df))
+```
+
+```{r}
+#select data of 1 date across all states for "2023 Sep 21 12:00:00 AM"
+
+data_subset <- df %>%
+  filter(date == "2023 Sep 21 12:00:00 AM")
+
+print(data_subset)
+
+```
+
+
+```{r}
+#Select state, date, "critical_staffing_shortage_today_yes" and "critical_staffing_shortage_today_no"
+
+data_subset <- data_subset %>%
+  select("state", "date", "critical_staffing_shortage_today_yes" , "critical_staffing_shortage_today_no")
+
+print(data_subset)
+#There are now 54 rows and 4 columns
+```
+
+
+Scatter plot between "critical_staffing_shortage_today_yes" and "critical_staffing_shortage_today_no"
+
+```{r}
+ggplot(data_subset, aes(x = critical_staffing_shortage_today_yes, y = critical_staffing_shortage_today_no)) +
+  geom_point() +
+  labs(
+    title = "Scatterplot of critical staffing shortage per day",
+    x = "critical_staffing_shortage_today_yes",
+    y = "critical_staffing_shortage_today_no"
+    
+  )
+```
+
+The distribution of shortage of critical staffs is within 20 while no-shortage is until 120. Though it is giving a relationship between these 2 fields, it does not make much of sense. 
+
+Let's select a state and see the shortage of critical staffs over date. 
+
+```{r}
+data_subset_2 <- df %>%
+  select (state, date, critical_staffing_shortage_today_yes)
+
+
+
+#Convert "date" column to date type
+data_subset_2$date <- as.Date(data_subset_2$date,format = "%Y %b %d %I:%M:%S %p")
+
+#select MN state
+data_subset_2 <- data_subset_2 %>%
+  filter(state=='MN')
+
+print(data_subset_2)
+
+#Overall 1572 rows now
+```
+
+
+```{r}
+#Plot scatter plot between date and critical_staffing_shortage_today_yes
+
+ggplot(data_subset_2, aes(x = date, y = critical_staffing_shortage_today_yes)) +
+  geom_point() +
+  labs(
+    title = "Scatterplot of critical staffing shortage of MN state",
+    x = "Date",
+    y = "critical_staffing_shortage_today_yes"
+    
+  )
+```
+
+Observation-
+There was a lots of shortage of Critical staffs during 2021 and 2022 which are then completely settled after 2023. 
+
+Let's improve the plot. I will use 3 aesthetics (color, size, alpha), 1 theme (theme_minimal), 1 facet layer (facet_wrap by a category variable). I will also include states with various colors. 
+
+```{r}
+data_subset_3 <- df %>%
+  select (state, date, critical_staffing_shortage_today_yes)
+
+
+
+#Convert "date" column to date type
+data_subset_3$date <- as.Date(data_subset_3$date,format = "%Y %b %d %I:%M:%S %p")
+
+
+print(data_subset_3)
+
+```
+
+
+Let's plot now.
+```{r}
+ggplot(data_subset_3, aes(
+  x = date,
+  y = critical_staffing_shortage_today_yes,
+  color = state,   # aesthetic 1
+  size = critical_staffing_shortage_today_yes,       # aesthetic 2
+  alpha = 0.7         # aesthetic 3
+)) +
+  geom_point() +
+  labs(
+    title = "Enhanced Scatterplot: Date vs Staff Shortage",
+    x = "Date",
+    y = "Critical Staff Shortage",
+    color = "State"
+  ) +
+  facet_wrap(~ state) +       # FACET layer
+  theme_minimal()                # THEME
+```
+
+Aesthetics Added-
+- color = color-coded groups
+- size = larger points for larger values
+- alpha = transparency improves overlapping visibility
+
+Theme-
+theme_minimal() → clean, modern look
+
+Facet Layer-
+facet_wrap → creates one plot per state category
+
+Let's keep 5 states for better visible plot
+
+```{r}
+
+data_subset_4 <- data_subset_3 %>%
+  filter(state %in% c("MN","ID","DC","IA","KS"))
+
+print(data_subset_4)
+
+
+```
+
+Plotting scatter plot for above dataset
+```{r}
+ggplot(data_subset_4, aes(
+  x = date,
+  y = critical_staffing_shortage_today_yes,
+  color = state,   # aesthetic 1
+  size = critical_staffing_shortage_today_yes,       # aesthetic 2
+  alpha = 0.7         # aesthetic 3
+)) +
+  geom_point() +
+  labs(
+    title = "Enhanced Scatterplot: Date vs Staff Shortage",
+    x = "Date",
+    y = "Critical Staff Shortage",
+    color = "State"
+  ) +
+  facet_wrap(~ state) +       # FACET layer
+  theme_minimal()                # THEME
+```
+
+Let's create one more variation
+```{r}
+ggplot(data_subset_4, aes(
+  x = date,
+  y = critical_staffing_shortage_today_yes,
+  color = state,
+  shape = state,
+  size = critical_staffing_shortage_today_yes,
+  alpha = 0.8
+)) +
+  geom_point() +
+  theme_classic()
+```
+
+Adding regression line 
+```{r}
+ggplot(data_subset_4, aes(
+  x = date,
+  y = critical_staffing_shortage_today_yes,
+  color = state,
+  shape = state,
+  alpha = 0.8
+)) +
+  geom_point(aes(size = critical_staffing_shortage_today_yes), alpha = 0.8) +
+  geom_smooth(method = "lm", se = FALSE, linewidth = 1)+
+  theme_classic()
+```
+
+Observations-
+a. If we see slopes of regression lines, it is downwards for all 5 states. This depicts that there has been improvement in handling shortages of critical staffs over the years. So the number of shortage is approaching less than 10 by 2024. 
+b. DC state trend is almost similar or equal to 0 for the entire timeframe. 
+c. I have used geom_smooth with aesthetic of size and alpha inside them. It represents the regression line. I have also removed standard error for the plot. 
